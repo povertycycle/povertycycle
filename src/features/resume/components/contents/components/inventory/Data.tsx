@@ -18,12 +18,23 @@ export const INVENTORY: InventoryData[] = [
     {
         name: "Pokemon Game & TCG Database",
         item: (full?: boolean) => <Pokemon full={full} />,
-        version: "0.4.0",
+        version: "1.9.0",
         redirect: "https://povertycycle.github.io/pokemon/",
         description: [
             "Pokemon game and trading card game database viewer.",
-            "v0.4.0 offers pokemons and items database.",
-            "Hours played: 249hrs",
+            "v1.9.0 offers pokemons, items, moves, and berries databases.",
+            "Hours played: 375hrs",
+        ],
+        affiliation: null,
+    },
+    {
+        name: "Color Palette",
+        item: (full?: boolean) => <ColorPalette />,
+        version: "1.0.0",
+        redirect: "https://povertycycle.github.io/color-palette/",
+        description: [
+            "Color palette generator.",
+            "Features uploading image and retriving its palette, as well as downloading the palette as PNGs.",
         ],
         affiliation: null,
     },
@@ -60,6 +71,14 @@ const Pokemon: React.FC<{ full?: boolean }> = ({ full }) => {
                     full ? "border-[16px]" : "border-4"
                 } border-black rounded-full`}
             />
+        </div>
+    );
+};
+
+const ColorPalette: React.FC = () => {
+    return (
+        <div className="w-full h-full flex items-center justify-center">
+            <i className="ri-angularjs-fill text-5xl text-white" />
         </div>
     );
 };

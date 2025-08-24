@@ -47,7 +47,7 @@ export const CUSTOM_ICONS: {
     },
     angular: {
         background: "bg-[#A6120D]",
-        icon: <i className="text-[#BABEC0] ri-angularjs-line" />,
+        icon: <i className="text-[#f0f0f0] ri-angularjs-line" />,
     },
     git: {
         background: "bg-[#F03C2E]",
@@ -2146,7 +2146,7 @@ export const CUSTOM_ICONS: {
     rust: {
         background: "bg-soft-white",
         icon: (
-            <svg width="90%" height="90%" viewBox="0 0 32 32">
+            <svg fill="#BABEC0" width="90%" height="90%" viewBox="0 0 32 32">
                 <path d="M15 4a1 1 0 1 1 2 0 1 1 0 0 1-2 0M4 12a1 1 0 1 1 2 0 1 1 0 0 1-2 0m22 0a1 1 0 0 1 2 0 1 1 0 0 1-2 0M6 14a1 1 0 0 0 1-1l-1-1h2v7H5a12 12 0 0 1-1-4zm7 0v-2h4l2 1-2 1zM8 26a1 1 0 1 1 2 0 1 1 0 0 1-2 0m14 0a1 1 0 0 1 2 0 1 1 0 0 1-2 0m0-2h-1v3a12 12 0 0 1-10 0v-3H8a12 12 0 0 1-1-1h9v-4h-3v-2h3c1 0 2 0 2 2l1 2 1 2h5a12 12 0 0 1-1 1zm6-9a12 12 0 0 1 0 2h-2v1l-1 1h-1l-2-4 2-3c0-2-1-3-2-3l-2-1H7a12 12 0 0 1 7-4l1 2h2l1-2a12 12 0 0 1 8 6l-1 3a1 1 0 0 0 0 1zm2 0v-1l2-1h-1l-1-1 1-2h-1l-1-1V7h-2V5c1 0 0-1 0 0h-2V3h-2l-1-1V1l-2 1-1-1V0l-1 2h-1l-1-2-1 2h-1l-1-2v1l-1 1-2-1v1L9 3H7v2H5c0-1-1 0 0 0v2H3v2l-1 1H1l1 2-1 1H0l2 1v1l-2 1 2 1v1l-2 1h1l1 1-1 2h1l1 1v2h2v2c-1 0 0 1 0 0h2v2h2l1 1v1l2-1 1 1v1l1-2h1l1 2 1-2h1l1 2v-1l1-1 2 1v-1l1-1h2v-2h2c0 1 1 0 0 0v-2h2v-2l1-1h1l-1-2 1-1h1l-2-1v-1l2-1z" />
             </svg>
         ),
@@ -2323,7 +2323,7 @@ export const CUSTOM_ICONS: {
     graphql: {
         background: "bg-[#E10098]",
         icon: (
-            <svg width="80%" height="80%" viewBox="0 0 100 100" fill="#BABEC0">
+            <svg width="80%" height="80%" viewBox="0 0 100 100" fill="#f0f0f0">
                 <path
                     fillRule="evenodd"
                     clipRule="evenodd"
