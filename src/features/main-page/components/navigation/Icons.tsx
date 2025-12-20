@@ -2,7 +2,6 @@ import { Dispatch, SetStateAction, useContext } from "react";
 import styles from "./icons.module.scss";
 import { DISPLAY_TEXTS, Menu } from "./constants";
 import { DepthContext } from "@/stores/depth";
-import { animateScroll as scroll } from "react-scroll";
 
 interface IconsProps {
     setText: Dispatch<SetStateAction<Menu>>;
@@ -100,10 +99,6 @@ const About: React.FC = () => {
 
     function deepDive() {
         setDive(true);
-        scroll.scrollTo(document.body.clientHeight, {
-            smooth: "easeInQuad",
-            duration: 2000,
-        });
     }
 
     return (
