@@ -5,7 +5,7 @@ export const AspectScienceIcon: React.FC = () => {
     return (
         <div className="h-full w-full flex items-center justify-center">
             <div
-                className="aspect-bg-white group-hover/aspects:bg-aspect-green rounded-full absolute"
+                className="bg-white transition-colors duration-200 group-hover/aspects:bg-aspect-green rounded-full absolute"
                 style={{
                     width: `${SIZE}px`,
                     height: `${SIZE}px`,
@@ -15,13 +15,13 @@ export const AspectScienceIcon: React.FC = () => {
                 return (
                     <div
                         key={i}
-                        className={`absolute h-[80%] w-[30%] rounded-[50%] group-hover/aspects:border-aspect-green aspect-border-white`}
+                        className={`absolute h-[80%] w-[30%] rounded-[50%] group-hover/aspects:border-aspect-green border-2 border-white transition-colors duration-200`}
                         style={{
                             transform: `rotateZ(${(i * 360) / ATOMS}deg)`,
                         }}
                     >
                         <div
-                            className="aspect-bg-white group-hover/aspects:bg-aspect-green rounded-full absolute bottom-0.5"
+                            className="bg-white transition-colors duration-200 group-hover/aspects:bg-aspect-green rounded-full absolute bottom-0.5"
                             style={{
                                 width: `${SIZE}px`,
                                 height: `${SIZE}px`,
@@ -47,7 +47,7 @@ const Stripes: React.FC<{ top: boolean }> = ({ top }) => {
                 return (
                     <div
                         key={i}
-                        className={`h-[110%] w-[15%] group-hover/aspects:bg-aspect-blue aspect-bg-white ${
+                        className={`h-[110%] w-[15%] group-hover/aspects:bg-aspect-blue bg-white transition-colors duration-200 ${
                             top ? "skew-x-[30deg]" : "skew-x-[-30deg]"
                         }`}
                     />
@@ -61,19 +61,19 @@ export const AspectArtsIcon: React.FC = () => {
     return (
         <div className="h-full w-full flex flex-col items-center justify-center">
             <Stripes top={true} />
-            <div className="w-[80%] h-[50%] group-hover/aspects:border-aspect-blue aspect-border-white border-2 overflow-hidden flex flex-col items-center">
+            <div className="w-[80%] h-[50%] group-hover/aspects:border-aspect-blue border-2 border-white transition-colors duration-200 border-2 overflow-hidden flex flex-col items-center">
                 <Stripes top={false} />
                 <div className="w-full h-[30%] border-white border-y-2 mt-2 group-hover/aspects:border-aspect-blue transition-colors duration-200 flex justify-between px-[30%]">
                     {Array.from({ length: 2 }).map((_, i: number) => {
                         return (
                             <div
                                 key={i}
-                                className="h-full w-[2px] group-hover/aspects:bg-aspect-blue aspect-bg-white"
+                                className="h-full w-[2px] group-hover/aspects:bg-aspect-blue bg-white transition-colors duration-200"
                             />
                         );
                     })}
                 </div>
-                <div className="w-[80%] mt-[3px] group-hover/aspects:bg-aspect-blue aspect-bg-white h-0.5" />
+                <div className="w-[80%] mt-[3px] group-hover/aspects:bg-aspect-blue bg-white transition-colors duration-200 h-0.5" />
             </div>
         </div>
     );
@@ -89,11 +89,11 @@ const Weight: React.FC<{ left: boolean }> = ({ left }) => {
         />,
         <div
             key="weight-1"
-            className="w-[35%] h-[40%] group-hover/aspects:border-aspect-red aspect-border-white border-2 rounded-full"
+            className="w-[35%] h-[40%] group-hover/aspects:border-aspect-red border-2 border-white transition-colors duration-200 border-2 rounded-full"
         />,
         <div
             key="weight-2"
-            className="w-[35%] h-[65%] group-hover/aspects:border-aspect-red aspect-border-white border-2 rounded-full"
+            className="w-[35%] h-[65%] group-hover/aspects:border-aspect-red border-2 border-white transition-colors duration-200 border-2 rounded-full"
         />,
         <div
             key="weight-3"
@@ -109,7 +109,7 @@ export const AspectRecreationIcon: React.FC = () => {
             <div className="w-[32%] h-full flex items-center">
                 <Weight left={true} />
             </div>
-            <div className="w-[36%] h-[15%] group-hover/aspects:border-aspect-red aspect-border-white border-2 rounded-full" />
+            <div className="w-[36%] h-[15%] group-hover/aspects:border-aspect-red border-2 border-white transition-colors duration-200 border-2 rounded-full" />
             <div className="w-[32%] h-full flex items-center">
                 <Weight left={false} />
             </div>
@@ -133,7 +133,7 @@ export const AspectNatureIcon: React.FC = () => {
                 return (
                     <div
                         key={i}
-                        className={`rounded-b-full group-hover/aspects:border-aspect-yellow rounded-r-full aspect-border-white border-2 absolute`}
+                        className={`rounded-b-full group-hover/aspects:border-aspect-yellow rounded-r-full border-2 border-white transition-colors duration-200 border-2 absolute`}
                         style={{
                             width: `${SIZE}%`,
                             height: `${SIZE}%`,

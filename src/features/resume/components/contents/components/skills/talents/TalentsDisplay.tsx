@@ -237,7 +237,7 @@ const ListView: React.FC<{ category: TalentType }> = ({ category }) => {
         </div>
     ) : (
         <div
-            className={`w-full max-w-[480px] h-0 grow flex flex-col px-4 gap-4 overflow-y-scroll form__scrollbar--custom`}
+            className={`w-full max-w-[480px] h-0 grow flex flex-col px-4 gap-4 overflow-y-scroll scrollbar`}
         >
             {Object.keys(tiers).map((tier) => {
                 return (

@@ -32,7 +32,7 @@ export const InventoryDetails: React.FC<{ selected: number }> = ({
                         </div>
                         <div className="h-[2px] bg-gold" />
                         <div
-                            className={`w-full h-0 grow overflow-y-scroll form__scrollbar--custom`}
+                            className={`w-full h-0 grow overflow-y-scroll scrollbar`}
                         >
                             <div className="w-full flex flex-col h-full gap-4 font-century-gothic text-sm tracking-[1px]">
                                 {item.description.map(

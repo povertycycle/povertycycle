@@ -1,50 +1,27 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
-@layer base {
-    *,
-    ::before,
-    ::after {
-        box-sizing: border-box;
-        border-style: solid;
-    }
-}
+@utility scrollbar {
+    @media screen and (min-width: 640px) {
+        &::-webkit-scrollbar {
+            overflow: hidden;
+            width: 6px;
+            height: 6px;
+        }
+        &::-webkit-scrollbar-track {
+            background-color: #ffffff2a;
+            border-radius: 20px;
+        }
+        &::-webkit-scrollbar-thumb {
+            cursor: pointer;
+            background-clip: content-box;
+            border-radius: 20px;
+            background: #b1b1b1;
 
-@layer components {
-    .form__scrollbar--custom {
-        @media screen and (min-width: 640px) {
-            &::-webkit-scrollbar {
-                overflow: hidden;
-                width: 6px;
-                height: 6px;
-            }
-            &::-webkit-scrollbar-track {
-                background-color: #ffffff2a;
-                border-radius: 20px;
-            }
-            &::-webkit-scrollbar-thumb {
-                cursor: pointer;
-                background-clip: content-box;
-                border-radius: 20px;
-                background: #b1b1b1;
-
-                &:hover {
-                    background: white;
-                }
+            &:hover {
+                background: white;
             }
         }
     }
-    .aspect-bg-white {
-        @apply bg-white transition-colors duration-200;
-    }
-    .aspect-border-white {
-        @apply border-2 border-white transition-colors duration-200;
-    }
-}
-
-:root {
-    --neon-text-glow: #3bb5f2;
 }
 
 // Fonts only for personal uses.

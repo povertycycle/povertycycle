@@ -23,7 +23,7 @@ const JournalOptions: React.FC<{
 }> = ({ active, setActive }) => {
     return (
         <div
-            className={`${styles.codexAnim} gap-0.5 p-2 sm:p-4 h-[30%] sm:h-full w-full sm:w-[30%] bg-gradient-to-r sm:from-black flex flex-col overflow-y-auto form__scrollbar--custom`}
+            className={`${styles.codexAnim} gap-0.5 p-2 sm:p-4 h-[30%] sm:h-full w-full sm:w-[30%] bg-gradient-to-r sm:from-black flex flex-col overflow-y-auto scrollbar`}
         >
             {OPTIONS.map((journal, index: number) => {
                 const isActive = active === index;
@@ -77,7 +77,7 @@ const JournalDescription: React.FC<{ active: number }> = ({ active }) => {
                 {selectedJournal.heading}
                 <div className="w-full h-0.5 bg-gradient-to-l via-white/70" />
             </div>
-            <div className="flex flex-col w-full gap-2 h-0 grow overflow-y-auto relative form__scrollbar--custom m-2 sm:mt-4 text-xxs sm:text-sm tracking-wider">
+            <div className="flex flex-col w-full gap-2 h-0 grow overflow-y-auto relative scrollbar m-2 sm:mt-4 text-xxs sm:text-sm tracking-wider">
                 <div className="flex w-full bg-gradient-to-l from-sea-blue-dark/35 items-center justify-center">
                     <span className="py-2 px-4 text-center italic font-century-gothic text-gold text-sm/5 sm:text-lg tracking-wide">
                         {selectedJournal.flavorText}

@@ -82,7 +82,7 @@ export const PatchNotesDisplay: React.FC = () => {
     return (
         <div className="w-full h-full flex flex-col relative p-2 sm:p-4">
             <div
-                className={`w-full h-0 grow overflow-y-auto flex flex-col gap-4 sm:gap-8 form__scrollbar--custom`}
+                className={`w-full h-0 grow overflow-y-auto flex flex-col gap-4 sm:gap-8 scrollbar`}
             >
                 {PATCH_NOTES.map((notes: Notes, index: number) => {
                     return <Notes key={index} notes={notes} />;

@@ -30,7 +30,7 @@ export const ExperienceDetails: React.FC = () => {
                 )}
                 {selected.description && (
                     <div
-                        className={`text-sm gap-2 py-2 my-1 border-y-4 border-gold tracking-[1px] font-century-gothic flex flex-col w-full overflow-y-auto form__scrollbar--custom whitespace-normal max-h-[240px]`}
+                        className={`text-sm gap-2 py-2 my-1 border-y-4 border-gold tracking-[1px] font-century-gothic flex flex-col w-full overflow-y-auto scrollbar whitespace-normal max-h-[240px]`}
                     >
                         {selected.description.map((desc: string, i: number) => (
                             <span key={i}>{desc}</span>
@@ -71,7 +71,7 @@ const TechStack: React.FC<{ stack: string[] }> = ({ stack }) => {
         <div
             ref={scrollRef}
             onWheel={scrollHorizontal}
-            className={`scroll-smooth flex gap-4 text-[2rem] overflow-x-scroll form__scrollbar--custom overflow-y-hidden relative`}
+            className={`scroll-smooth flex gap-4 text-[2rem] overflow-x-scroll scrollbar overflow-y-hidden relative`}
             style={{ maxHeight: `${SIZE}px` }}
         >
             {stack.map((icon: string, i: number) => {

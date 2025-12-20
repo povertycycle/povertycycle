@@ -36,7 +36,7 @@ const InventoryList: React.FC<{
 
     return (
         <div
-            className={`w-1/3 h-1/2 overflow-y-scroll form__scrollbar--custom relative bg-gradient-to-l from-sea-green-dark/50 to-sea-green-bleak/25 rounded-[4px]`}
+            className={`w-1/3 h-1/2 overflow-y-scroll scrollbar relative bg-gradient-to-l from-sea-green-dark/50 to-sea-green-bleak/25 rounded-[4px]`}
             style={{ padding: `${PADDING}px` }}
         >
             <div
