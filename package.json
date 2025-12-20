@@ -10,10 +10,9 @@
     "deploy": "npm run build && npm run export && touch ./out/.nojekyll && gh-pages -d out -t true"
   },
   "dependencies": {
-    "eslint-config-next": "^14.2.12",
-    "next": "^14.2.12",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "next": "^16.0.10",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
     "react-scroll": "^1.9.0",
     "remixicon": "^4.2.0"
   },
