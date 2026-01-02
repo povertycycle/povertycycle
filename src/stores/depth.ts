@@ -2,7 +2,8 @@ import { createContext, Dispatch, SetStateAction } from "react";
 
 type DepthContextProps = {
     dive: boolean;
-    setDive: Dispatch<SetStateAction<boolean>>;
+    goDown: () => void;
+    goUp: () => void;
 };
 
 /**
@@ -10,5 +11,6 @@ type DepthContextProps = {
  */
 export const DepthContext = createContext<DepthContextProps>({
     dive: false,
-    setDive: () => {},
+    goDown() {},
+    goUp() {},
 });

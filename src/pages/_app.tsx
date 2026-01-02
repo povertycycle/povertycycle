@@ -1,4 +1,4 @@
-import "@/styles/global.scss";
+import "@/styles/global.css";
 import type { AppProps } from "next/app";
 import "remixicon/fonts/remixicon.css";
 

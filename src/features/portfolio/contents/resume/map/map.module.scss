@@ -1,0 +1,12 @@
+.mapAnim {
+    animation: build-map-display 1s ease-in-out;
+}
+
+@keyframes build-map-display {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}

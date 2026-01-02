@@ -6,8 +6,8 @@ export enum ResourceType {
 }
 
 export const RESOURCE_COLORS: Record<ResourceType, string> = {
-    [ResourceType.LIFE]: "text-life-cost",
-    [ResourceType.MANA]: "text-mana-cost",
-    [ResourceType.FLAIR]: "text-flair-cost",
-    [ResourceType.FOCUS]: "text-focus-cost",
+    [ResourceType.LIFE]: "text-life",
+    [ResourceType.MANA]: "text-mana",
+    [ResourceType.FLAIR]: "text-flair",
+    [ResourceType.FOCUS]: "text-focus",
 };

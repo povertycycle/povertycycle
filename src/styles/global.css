@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@utility scrollbar {
+	&::-webkit-scrollbar {
+		overflow: hidden;
+		width: 6px;
+		height: 6px;
+	}
+	&::-webkit-scrollbar-track {
+		background-color: #ffffff2a;
+		border-radius: 20px;
+	}
+	&::-webkit-scrollbar-thumb {
+		cursor: pointer;
+		background-clip: content-box;
+		border-radius: 20px;
+		background: #b1b1b1;
+
+		&:hover {
+			background: white;
+		}
+	}
+} 
+
+@utility dark-water {
+	background: linear-gradient(90deg,rgba(0,0,0,0.3) 30%,rgba(0,0,0,0.3) 70%);
+
+	@media screen and (min-width:640px) {
+		background:linear-gradient(90deg,rgba(0,0,0,0.5) 0%, transparent 50%,rgba(0,0,0,0.5) 100%);	
+	}
+}
+
+/* Fonts only for personal uses. */
+@font-face {
+    font-family: andes;
+    src: url(./fonts/andes.ttf);
+}
+@font-face {
+    font-family: market-deco;
+    src: url(./fonts/market-deco.ttf);
+}
+@font-face {
+    font-family: century-gothic;
+    src: url(./fonts/century-gothic.otf);
+}
+
+/* Initalizer for custom default sizing. */
+html,
+body,
+body > header {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+body {
+    /* overflow: hidden; */
+    background-color: black;
+    scroll-behavior: smooth;
+    touch-action: none;
+}
+
+@media only screen and (max-width: 768px) {
+    [data-mobiletext] > span {
+        display: none;
+    }
+
+    [data-mobiletext]::before {
+        content: attr(data-mobiletext);
+    }
+}
+:root {
+    --neon-glow: #3bb5f2;
+    --neon: #E1F5FF;
+}
+
+@theme {
+    --breakpoint-xs: 480px;
+    --radius-semi: 4px;
+    --text-xxs: 10px;
+    --font-andes: "andes";
+    --font-market-deco: "market-deco";
+    --font-century-gothic: "century-gothic";
+    --color-base-white: #FAFAFA;
+    --color-rain: #A1C6CC;
+	--color-rain-pale: #565960;
+    --color-sea-blue-dark: #136087;
+    --color-sea-blue-darker: #07202C;
+    --color-sea-blue-gray: #777d81;
+    --color-sea-green-pale: #67aba8;
+    --color-sea-green: #1a827c;
+    --color-sea-green-dark: #0d403d;
+    --color-gold-pale: #b19d62;
+    --color-gold: #F2A10C;
+    --color-gold-desaturated: #959595;
+    --color-aspect-blue: #00e8ff; /* '#00cfff'; */
+    --color-aspect-blue-dark: #00555d;
+    --color-aspect-red: #ff0025; /* '#ff0025'; */
+    --color-aspect-red-dark: #59000d;
+    --color-aspect-yellow: #ffa300; /*'#ffaf00'; */
+    --color-aspect-yellow-dark: #694302;
+    --color-aspect-green: #1cff00;
+    --color-aspect-green-dark: #094f00;
+    --color-mana: #83f0ff;
+    --color-flair: #fc6d65;
+    --color-focus: #ffdd00;
+    --color-life: #98FB98;
+	--animate-load-in: load-in 0.3s ease;
+	--shadow-icon: inset 0 0 8px #000000;
+
+	@keyframes load-in {
+		from {
+			opacity: 0;
+		}
+		to {
+			opacity: 1;
+		}
+	}
+}

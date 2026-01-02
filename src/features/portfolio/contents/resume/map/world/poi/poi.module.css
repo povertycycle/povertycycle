@@ -1,0 +1,13 @@
+
+.expOptions {
+    animation: exp-option 0.2s ease;
+}
+
+@keyframes exp-option {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}

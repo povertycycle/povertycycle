@@ -1,24 +1,22 @@
-import React from "react";
-
 /**
  * SVGs compressed with jakearchibald.github.io/svgomg
  */
-export const CUSTOM_ICONS: {
-    [key: string]: { background: string; icon: JSX.Element };
-} = {
+type IconData = { background: string; Icon: JSX.Element };
+
+export const CUSTOM_ICONS: Record<string, IconData> = {
     html5: {
         background: "bg-[#F06529]",
-        icon: <i className="ri-html5-fill" />,
+        Icon: <i className="ri-html5-fill" />,
     },
     php: {
         background: "bg-[#777BB3]",
-        icon: (
+        Icon: (
             <div className="font-mono text-[1.25rem] skew-x-[-15deg]">php</div>
         ),
     },
     javascript: {
         background: "bg-[#F0DB4F]",
-        icon: (
+        Icon: (
             <div className="flex items-center justify-center font-sans font-bold text-[1.5rem] text-black">
                 JS
             </div>
@@ -26,11 +24,11 @@ export const CUSTOM_ICONS: {
     },
     css: {
         background: "bg-[#2965F1]",
-        icon: <i className="ri-css3-fill" />,
+        Icon: <i className="ri-css3-fill" />,
     },
     mysql: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="flex items-center justify-center font-serif text-[0.75rem]">
                 <span className="text-[#00758F]">My</span>
                 <span className="text-[#F29111]">SQL</span>
@@ -39,19 +37,19 @@ export const CUSTOM_ICONS: {
     },
     react: {
         background: "bg-[#333333]",
-        icon: <i className="text-[#61DBFB] ri-reactjs-fill" />,
+        Icon: <i className="text-[#61DBFB] ri-reactjs-fill" />,
     },
     "vue-js": {
         background: "bg-[#34495E]", // #41B883
-        icon: <i className="text-[#BABEC0] ri-vuejs-line" />,
+        Icon: <i className="text-[#BABEC0] ri-vuejs-line" />,
     },
     angular: {
         background: "bg-[#A6120D]",
-        icon: <i className="text-[#f0f0f0] ri-angularjs-line" />,
+        Icon: <i className="text-[#f0f0f0] ri-angularjs-line" />,
     },
     git: {
         background: "bg-[#F03C2E]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 90 130">
                 <path
                     fill="#FFFEFE"
@@ -62,15 +60,15 @@ export const CUSTOM_ICONS: {
     },
     typescript: {
         background: "bg-[#007acc]",
-        icon: (
-            <div className="font-sans text-[1.5rem] text-soft-white font-bold">
+        Icon: (
+            <div className="font-sans text-[1.5rem] text-base-white font-bold">
                 TS
             </div>
         ),
     },
     django: {
         background: "bg-[#092E20]",
-        icon: (
+        Icon: (
             <div className="text-[#BABEC0] font-sans font-bold text-[1.5rem]">
                 dj
             </div>
@@ -78,23 +76,23 @@ export const CUSTOM_ICONS: {
     },
     gitlab: {
         background: "bg-[#E2432A]",
-        icon: <i className="text-[#FCA326] ri-gitlab-fill" />,
+        Icon: <i className="text-[#FCA326] ri-gitlab-fill" />,
     },
     github: {
         background: "bg-black",
-        icon: <i className="text-[2.5rem] text-soft-white ri-github-fill" />,
+        Icon: <i className="text-[2.5rem] text-base-white ri-github-fill" />,
     },
     c: {
         background: "bg-[#283593]",
-        icon: <div className="font-mono font-bold text-[2rem]">C</div>,
+        Icon: <div className="font-mono font-bold text-[2rem]">C</div>,
     },
     csharp: {
         background: "bg-[#682676]",
-        icon: <div className="font-mono font-bold text-[2rem]">C#</div>,
+        Icon: <div className="font-mono font-bold text-[2rem]">C#</div>,
     },
     "c++": {
         background: "bg-[#044F88]",
-        icon: (
+        Icon: (
             <div className="font-mono font-bold text-[2rem] flex items-center">
                 C<span className="text-[1rem]">++</span>
             </div>
@@ -102,7 +100,7 @@ export const CUSTOM_ICONS: {
     },
     "asp-net-core": {
         background: "bg-[#044F88]",
-        icon: (
+        Icon: (
             <div className="flex flex-col items-center font-mono">
                 <span className="text-[1rem] leading-[1rem]">.NET</span>
                 <span className="text-[0.75rem] leading-[0.75rem]">Core</span>
@@ -111,11 +109,11 @@ export const CUSTOM_ICONS: {
     },
     tailwind: {
         background: "bg-[#38bdf8]",
-        icon: <i className="text-white ri-tailwind-css-fill" />,
+        Icon: <i className="text-white ri-tailwind-css-fill" />,
     },
     ocaml: {
         background: "bg-[#EC670F]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 10 64 40">
                 <path
                     fill="#fff"
@@ -126,23 +124,23 @@ export const CUSTOM_ICONS: {
     },
     pencil: {
         background: "bg-[#41424C]",
-        icon: <i className="ri-pencil-fill" />,
+        Icon: <i className="ri-pencil-fill" />,
     },
     pen: {
         background: "bg-black",
-        icon: <i className="ri-ball-pen-fill" />,
+        Icon: <i className="ri-ball-pen-fill" />,
     },
     brush: {
         background: "bg-gradient-to-r from-red-500 via-yellow-500 to-sky-500",
-        icon: <i className="ri-brush-fill" />,
+        Icon: <i className="ri-brush-fill" />,
     },
     sing: {
         background: "bg-[#d65b5b]",
-        icon: <i className="ri-mic-fill" />,
+        Icon: <i className="ri-mic-fill" />,
     },
     audacity: {
         background: "bg-[#CD201F]",
-        icon: (
+        Icon: (
             <svg fill="#fafafa" width="80%" height="80%" viewBox="0 0 24 24">
                 <path d="M12 2 6 4C4 6 3 7 3 9v1c-2 1-3 3-3 6s2 6 4 6V9l2-4 6-1 6 1 2 4v13c2 0 4-3 4-6s-1-5-3-6V9c0-2-1-3-3-5l-6-2zm0 6-1 9-1-8-1 7v-1l-1-4v5l-1-4v3H6v2-7a1 1 0 0 0-1 0v12l1-1v-3l1 2v-2 3-4l1 1v3-4h1v4l1-5 1 5v-4l1 5 1-5v4l1-4 1 4v-3l1-1v4l1-4 1 2v-2 4l1 1V10h-1v6-3l-1 2v-3l-1 4v-1l-1-6-1 5v2l-1-5v4l-1 1z" />
             </svg>
@@ -150,7 +148,7 @@ export const CUSTOM_ICONS: {
     },
     garageband: {
         background: "bg-gradient-to-b from-[#F57A37] to-[#FABF2F]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 100 100" fill="#FAFAFA">
                 <path d="m90 0-1 1 1 2h-2l-2 1 1 1-1 1-1-1-1 1 1 2-1 3-33 30-1 1-2-2v-3l1-3-3-3h-3c-5 2-8 6-9 11l-2 3-4 1h-4c-7 1-15 4-19 10L0 66c-1 6 1 13 5 18l5 8c5 4 11 7 17 8h7c12-3 21-14 19-27l1-2 2-3 4-2 2-1c4-2 7-6 8-8l-1-4-3-2h-5l-2-1v-2l31-33 2-1 1 1h2l-1-2 1-1 2 1v-1l1-1-2-1 1-1 2 2V8l1-2-2-2c0-1-1-2-3-2l-2-2-2 1-1-1ZM48 45l8 7-3 4-9-8 4-3ZM37 56l8 7-3 4-8-8 3-3ZM26 66c-1-1 1-2 1-2l9 10-1 1-9-9Z" />
             </svg>
@@ -158,7 +156,7 @@ export const CUSTOM_ICONS: {
     },
     "adobe-audition": {
         background: "bg-[#00005b]",
-        icon: (
+        Icon: (
             <span className="text-[#BABEC0] text-[1.5rem] font-bold font-mono">
                 Au
             </span>
@@ -166,7 +164,7 @@ export const CUSTOM_ICONS: {
     },
     "adobe-photoshop": {
         background: "bg-[#18152E]",
-        icon: (
+        Icon: (
             <span className="text-[#40D0FB] text-[1.5rem] font-bold font-mono">
                 Ps
             </span>
@@ -174,7 +172,7 @@ export const CUSTOM_ICONS: {
     },
     musescore: {
         background: "bg-[#2A567B]",
-        icon: (
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 120 100">
                 <path
                     fill="#FAFAFA"
@@ -185,7 +183,7 @@ export const CUSTOM_ICONS: {
     },
     sibelius: {
         background: "bg-[#7826E7]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 100 110">
                 <path
                     fill="#BABEC0"
@@ -196,7 +194,7 @@ export const CUSTOM_ICONS: {
     },
     dorico: {
         background: "bg-[#B75C01]",
-        icon: (
+        Icon: (
             <svg width="60%" height="60%" fill="#BABEC0" viewBox="0 0 100 100">
                 <path d="M0 3V0h49l15 2 2 1 2 1h1a49 49 0 0 1 28 30l2 8 1 2v13h-1v4l-1 2c-5 21-24 36-45 37H27V69h1l5 1c11 1 21-2 30-9 5-4 8-11 9-17 1-4 0-6-1-9-2-3-5-5-8-6-4-2-8-2-12-2l-5 1-6 2-7 3c-6 3-10 8-13 13v1l-2 4v49H0V3Z" />
             </svg>
@@ -205,7 +203,7 @@ export const CUSTOM_ICONS: {
     finale: {
         background:
             "bg-gradient-to-br from-[#215788] via-[#278BAA] to-[#5FB58B]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" fill="#BABEC0" viewBox="0 0 100 150">
                 <path d="M39 27C45 11 57 2 75 0h25l-3 23-22 1c-5 1-9 4-12 9-2 6-3 11-3 17l30 1-4 21-30 1-4 19-3 21-7 18c-6 11-16 17-29 19H0l5-22c21 2 23-20 26-55 1-3-17-1-17-2l4-21h16l1-6 4-17Z" />
             </svg>
@@ -213,7 +211,7 @@ export const CUSTOM_ICONS: {
     },
     brass: {
         background: "bg-[#ffb220]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 144 270" fill="#BABEC0">
                 <path d="m42 15-7 1v21h4c9 2 11 5 9 13l-1 13v186l2 12c1 4-1 5-5 6-8 2-17 3-25 1-6-2-9-9-5-14l1-6V56l-1-11c-1-4 1-6 5-7l8-1V15h-8V5h25l-2 10z" />
                 <path d="M62 12c0-8 0-8 8-8h17v10l-8 2v21h4c9 2 11 6 8 15l-1 7a71725 71725 0 0 0 2 194c3 5 0 13-5 14-8 2-16 3-25 1-5-2-8-10-5-14l2-5V56l-1-10c-1-5 1-7 6-8l6-1V17l-8-5z" />
@@ -223,11 +221,11 @@ export const CUSTOM_ICONS: {
     },
     woodwinds: {
         background: "bg-[#D1D7D5]",
-        icon: <i className="text-black text-[2rem] font-bold ri-more-2-line" />,
+        Icon: <i className="text-black text-[2rem] font-bold ri-more-2-line" />,
     },
     strings: {
         background: "bg-[#744800]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" fill="#fafafa" viewBox="0 0 100 125">
                 <path d="m13 124-3-3c-6-3-10-10-10-17 0-8 5-12 13-12 5 0 10 4 9 10 0 5-2 9-7 9h-4v1l4 7h1c9 0 15-4 21-11l7-15 5-25c0-2-10-7-12-8 3-1 13-1 14-4l4-21c1-8 4-16 9-23 3-5 8-9 15-11l6-1 4 1h2c6 3 9 8 9 15v3c-1 2-2 4-5 5h-7c-3-1-4-3-4-6l2-6c1-2 3-3 5-3h1l-1-1-1-2c-2-3-3-3-6-3l-7 5c-3 4-6 8-7 13-4 11-7 23-8 35l-1 10c0 2 11 7 13 9-2 1-14-1-15 2l-1 8-7 19c-3 6-7 12-13 16-5 3-10 5-15 5l-10-1Z" />
             </svg>
@@ -235,7 +233,7 @@ export const CUSTOM_ICONS: {
     },
     percussion: {
         background: "bg-[#F5F5F5]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" fill="#BABEC0" viewBox="0 0 309 309">
                 <path d="M13 275c-7 7-8 18-2 25 7 6 18 5 25-2l112-118 131-62c5 2 11 2 17-1 10-4 16-12 13-19s-13-8-23-4c-6 3-11 7-13 12l-90 37L283 38c5 0 10-2 15-7 8-8 10-18 5-23s-16-3-23 5c-5 5-7 11-7 16L130 164 0 217v32l80-37-67 63z" />
             </svg>
@@ -243,7 +241,7 @@ export const CUSTOM_ICONS: {
     },
     keyboard: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" fill="#FAFAFA" viewBox="0 0 100 125">
                 <path d="M30 0h9v59h8v66H22V59h8V0Zm47 125H53V59h8V0h8v59h8v66Zm7 0V59h8V0h8v125H84ZM8 0v59h7l1 1v65H0V0h8Z" />
             </svg>
@@ -251,7 +249,7 @@ export const CUSTOM_ICONS: {
     },
     cubase: {
         background: "bg-[#AF142D]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 105 127">
                 <path
                     fill="#BABEC0"
@@ -262,7 +260,7 @@ export const CUSTOM_ICONS: {
     },
     "pro-tools": {
         background: "bg-[#7826E7]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 1000 1000">
                 <path
                     fill="#BABEC0"
@@ -272,8 +270,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     krita: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 1024 1024">
                 <defs>
                     <linearGradient
@@ -397,7 +395,7 @@ export const CUSTOM_ICONS: {
     },
     "adobe-pr": {
         background: "bg-[#00005b]",
-        icon: (
+        Icon: (
             <span className="text-[#BABEC0] text-[1.5rem] font-bold font-mono">
                 Pr
             </span>
@@ -405,7 +403,7 @@ export const CUSTOM_ICONS: {
     },
     "adobe-lr": {
         background: "bg-[#18152E]",
-        icon: (
+        Icon: (
             <span className="text-[#BABEC0] text-[1.5rem] font-bold font-mono">
                 Lr
             </span>
@@ -413,7 +411,7 @@ export const CUSTOM_ICONS: {
     },
     "adobe-ae": {
         background: "bg-[#00005b]",
-        icon: (
+        Icon: (
             <span className="text-[#BABEC0] text-[1.5rem] font-bold font-mono">
                 Ae
             </span>
@@ -421,7 +419,7 @@ export const CUSTOM_ICONS: {
     },
     "adobe-ai": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <span className="text-[#ff9a00] text-[1.5rem] font-bold font-mono">
                 Ai
             </span>
@@ -429,15 +427,15 @@ export const CUSTOM_ICONS: {
     },
     "adobe-pt": {
         background: "bg-[#1e3201]",
-        icon: (
+        Icon: (
             <span className="text-[#BABEC0] text-[1.5rem] font-bold font-mono">
                 Pt
             </span>
         ),
     },
     blender: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 64 64">
                 <path
                     fill="#BABEC0"
@@ -456,7 +454,7 @@ export const CUSTOM_ICONS: {
     },
     zbrush: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 512 512">
                 <path
                     fill="#FAFAFA"
@@ -466,8 +464,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     "3ds-max": {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg
                 width="50%"
                 height="50%"
@@ -481,8 +479,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     maya: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="50%" height="50%" viewBox="77 39 100 97">
                 <path
                     fill="#BABEC0"
@@ -492,8 +490,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     alias: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="50%" height="50%" viewBox="92 55 97 106">
                 <path
                     fill="#BABEC0"
@@ -503,8 +501,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     "fusion-360": {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="50%" height="50%" viewBox="84 211 35 56">
                 <path
                     fill="#BABEC0"
@@ -515,7 +513,7 @@ export const CUSTOM_ICONS: {
     },
     rhino: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 512 512" fill="#BABEC0">
                 <path d="M192 354c0 8-6 11-10 2-50-91-115-109-172-91-20-1-4-47 0-60 5-12 51-4 71 4 23-80-5-108-11-115-6-8 2-11 2-11s47-15 67-19 25 3 29 21c16 63-45 143-45 143s6 11 22 16c45-43 58-105 60-147 0 0-1-15 11-8 12 8 56 45 64 100 2 22-17 32-17 32-47 33-91 44-97 48 25 35 27 75 26 85zm14-59c-1 4 2 23 0 39-5 12-7 19 2 26 10 7 79 40 119 83 15 16 23-4 12-13-3-3-18-16-18-21 1-5 9 4 12 7-8-17 10-38 30-14 8 8 2 26-5 31 8-7-5-26-16-15-5 5 10 17 13 19 3 3 15-7 20-13 3-5 7-8 13-36 2-7 5-10 11-16 7-6 100-84 110-117 6-17 3-23-10-11-12 12-83 65-110 73-27 7-32-6-28-9 3-3 62-67-4-33-24 9-48-10-53-28-11-34-10-41-34-20-13 11-36 22-45 25-26 7-36 36-15 39s33-1 27 5c-6 7-15 12-5 17l29 20c1 1 10 2 12-4 3-6 1-8-1-9s0-4 4-3c4 0 14-3 16-5 3-2 30-6 37 3-8 3-10-2-21 1-6 3-20 5-27 20-5 11-7 35-27 28-21-7-42-13-39-34 3-20 2-34-9-35z" />
             </svg>
@@ -523,7 +521,7 @@ export const CUSTOM_ICONS: {
     },
     "davinci-resolve": {
         background: "bg-black", // circular gradient
-        icon: (
+        Icon: (
             <svg width="60%" height="60%" viewBox="62 66 379 350">
                 <path
                     fill="#BABEC0"
@@ -542,7 +540,7 @@ export const CUSTOM_ICONS: {
     },
     "media-composer": {
         background: "bg-[#7B2CE8]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 210 200">
                 <path
                     fill="#BABEC0"
@@ -556,8 +554,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     "blackmagic-fusion": {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 240 240">
                 <path
                     fill="#BABEC0"
@@ -576,7 +574,7 @@ export const CUSTOM_ICONS: {
     },
     "foundry-katana": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 364 364">
                 <path
                     fill="#BABEC0"
@@ -587,7 +585,7 @@ export const CUSTOM_ICONS: {
     },
     "foundry-modo": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="60%" height="60%" viewBox="230 253 560 475">
                 <path
                     fill="#BABEC0"
@@ -598,7 +596,7 @@ export const CUSTOM_ICONS: {
     },
     opentoonz: {
         background: "bg-[#589C3C]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 256 256">
                 <path
                     fill="#FDFEFD"
@@ -612,8 +610,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     "clip-studio-paint": {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 100 100">
                 <path
                     fill="#BABEC0"
@@ -624,7 +622,7 @@ export const CUSTOM_ICONS: {
     },
     "toon-boom": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 90 120">
                 <path
                     fill="#BABEC0"
@@ -635,7 +633,7 @@ export const CUSTOM_ICONS: {
     },
     lego: {
         background: "bg-[#DA291C]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 75 30">
                 <path
                     fill="#050505"
@@ -651,7 +649,7 @@ export const CUSTOM_ICONS: {
     },
     badminton: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 50 50">
                 <path
                     fill="#FAFAFA"
@@ -662,11 +660,11 @@ export const CUSTOM_ICONS: {
     },
     "table-tennis": {
         background: "bg-[#004D80]",
-        icon: <i className="text-[#A4230D] text-[2.25rem] ri-ping-pong-fill" />,
+        Icon: <i className="text-[#A4230D] text-[2.25rem] ri-ping-pong-fill" />,
     },
     chess: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="w-full h-full relative">
                 <div className="w-1/2 h-1/2 bg-black absolute top-0 right-0" />
                 <div className="w-1/2 h-1/2 bg-black absolute bottom-0 left-0" />
@@ -675,27 +673,27 @@ export const CUSTOM_ICONS: {
     },
     baseball: {
         background: "bg-[#3D4741]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 90 125" fill="#FCC998">
                 <path d="M40 59 29 78 5 114c-2 0-3 0-4 2-2 1-1 4 1 5l5 3 2 1 3-2v-4l24-36 14-17 12-14 12-17 14-22c3-4 1-7 0-8l-5-4-3-1c-2 0-4 1-6 4L60 25 49 43l-9 16Z" />
             </svg>
         ),
     },
     football: {
-        background: "bg-soft-white",
-        icon: <i className="text-black text-[2.5rem] ri-football-fill" />,
+        background: "bg-base-white",
+        Icon: <i className="text-black text-[2.5rem] ri-football-fill" />,
     },
     dota: {
         background: "bg-[#A4230D]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 20 18">
                 <path d="m0 17 2 1h2l3-1-5-5M0 1l16 17h2l2-5L2 0m10 2 5 3 1-3-1-1" />
             </svg>
         ),
     },
     cs: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 95 120">
                 <path
                     fill="#010101"
@@ -706,7 +704,7 @@ export const CUSTOM_ICONS: {
     },
     overwatch: {
         background: "bg-[#4A4C4E]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 50 50">
                 <path
                     fill="#FA9C1E"
@@ -721,7 +719,7 @@ export const CUSTOM_ICONS: {
     },
     r6: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 63 132">
                 <path
                     fill="#FFF"
@@ -736,7 +734,7 @@ export const CUSTOM_ICONS: {
     },
     wot: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" fill="#999E98" viewBox="0 0 55 75">
                 <path d="M49 16 38 6H17L6 16h16v46l6 5 5-5V16h16Z" />
                 <path d="M49 21H39v20l-6 5 8 8 8-8V21ZM17 41V21H6v25l8 8 8-8-5-5Z" />
@@ -746,7 +744,7 @@ export const CUSTOM_ICONS: {
     },
     hearthstone: {
         background: "bg-[#5A74A5]",
-        icon: (
+        Icon: (
             <svg height="70%" width="70%" viewBox="0 0 25 25">
                 <path
                     fill="#62E8F3"
@@ -757,7 +755,7 @@ export const CUSTOM_ICONS: {
     },
     warcraft: {
         background: "bg-gradient-to-br from-[#5B779E] to-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="11 11 26 26">
                 <path
                     fill="#ecd500"
@@ -774,7 +772,7 @@ export const CUSTOM_ICONS: {
     },
     starcraft: {
         background: "bg-[#3969A4]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" fill="#ACC3E3" viewBox="0 0 50 50">
                 <path d="M28 50V35c4 6 10 4 10 4 0 6-7 10-10 11Zm-5-13v13c-5-1-10-5-10-12l10-1ZM12 16l14 14c0 3-2 4-4 4H0l5-4s12 2 13 1L3 16h9Zm22 0c-7 3-1 22 13 17-5 8-25 0-21-17h8Zm-2-6h18l-6 5c0-3-15-2-16-2l4-3Zm-11 5L3 14c-5 1-2-2 0-3h22s-4 6-4 4Zm2-7H12c1-4-5-6-5-5l9-3 7 3v5ZM7 3H6h1Zm37-1c-4 0-6 6-7 6-5 0-8 0-9 2V3l6-3 10 2Z" />
             </svg>
@@ -782,7 +780,7 @@ export const CUSTOM_ICONS: {
     },
     borderlands: {
         background: "bg-[#d0a148]",
-        icon: (
+        Icon: (
             <svg width="90%" height="90%" viewBox="0 0 61 61">
                 <path
                     fill="#721E19"
@@ -794,7 +792,7 @@ export const CUSTOM_ICONS: {
     },
     aoe: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 34 48">
                 <path
                     fill="#EB0709"
@@ -809,7 +807,7 @@ export const CUSTOM_ICONS: {
     },
     hades: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 50 50">
                 <path
                     fill="#AC1E0A"
@@ -832,7 +830,7 @@ export const CUSTOM_ICONS: {
     },
     hk: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="90%" height="90%" viewBox="0 0 62 94">
                 <path
                     fill="#FCFCFC"
@@ -843,7 +841,7 @@ export const CUSTOM_ICONS: {
     },
     ori: {
         background: "bg-gradient-to-bl from-[#0D51B5] to-[#DD86CB]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 53 46">
                 <path
                     fill="#EEFCFD"
@@ -866,7 +864,7 @@ export const CUSTOM_ICONS: {
     },
     diablo: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 -3 50 47">
                 <path
                     fill="#FD3107"
@@ -877,7 +875,7 @@ export const CUSTOM_ICONS: {
     },
     poe: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 30 50">
                 <path
                     fill="#f9d11d"
@@ -888,15 +886,15 @@ export const CUSTOM_ICONS: {
     },
     ln: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" fill="#FAFAFA" viewBox="0 0 60 37">
                 <path d="M30 37c-3 0-2-1-2-4l-6-1c2-3 6-4 5-10l-5-6 8-10 9 10-5 7 1 14-2-1c0-2-2-7-3 1Zm3-21c-2 5-3 4-5 1 3-4 4-2 5-1Zm-2 6 5-6-5-5-5 6 5 5Zm-11 8C17 33 1 18 0 17-2 16 16 0 31 0c16 0 28 16 29 17S45 33 41 31l-2-6c3-2 11-7 0-18-4-4-10-7-18 0-10 10-3 17 1 18l-2 5Z" />
             </svg>
         ),
     },
     sh: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="70%" height="70%" fill="black" viewBox="0 0 65 48">
                 <path d="M41 33c-3 3-2 11-1 14h-9s1-13-1-18c6-1-9-10-8-9 12 7 10-14 9-20h8c2 0 2 14 1 16s9 2 6-1c7 7 5-14 5-15l9 1s-1 12 2 14c-5 5 5 8 3 8-8 0-5 16-3 15 3-2-3 0-2 8l-3 1c1-4-2-7-2 0h-5c0-3 3-22-7-16l5-5c-6-4-15 3-7 7Zm-15 3c-2 8-15 16-25 9V33c10 20 22-7 7-1l1-3C-3 22-5-4 17 0c2 1 4 6 3 7-2 2 1 5 0 5l-4 5c1-1 4-6 1-7 3 0-5-5-7 1-3 5 2 10 6 7-1 5 11 15 8 18-5 5 1 2 2 0Zm23-7c3 3 4-2 2-2-1-1-3 1-2 2Zm4-10c1-1-1-1-1-1-2 2-1 5 1 1Zm2-9c1 4 4 5 3-1-1-3-4-3-3 1Zm-20 2 4-1c0-4-5-3-4 1Z" />
             </svg>
@@ -904,7 +902,7 @@ export const CUSTOM_ICONS: {
     },
     re: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 30 30">
                 <path
                     fill="#c00"
@@ -919,7 +917,7 @@ export const CUSTOM_ICONS: {
     },
     "dead-space": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 38 100">
                 <path
                     fill="#D60106"
@@ -930,7 +928,7 @@ export const CUSTOM_ICONS: {
     },
     mh: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 58 75">
                 <path
                     fill="#6FC687"
@@ -941,7 +939,7 @@ export const CUSTOM_ICONS: {
     },
     er: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 80 67">
                 <path
                     fill="#CB0101"
@@ -952,7 +950,7 @@ export const CUSTOM_ICONS: {
     },
     gow: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 45 40">
                 <path
                     fill="#BC1622"
@@ -962,8 +960,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     "alan-wake": {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 79 195">
                 <path
                     fill="black"
@@ -974,7 +972,7 @@ export const CUSTOM_ICONS: {
     },
     "outer-wilds": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 50 50">
                 <path
                     fill="#FF7D26"
@@ -989,7 +987,7 @@ export const CUSTOM_ICONS: {
     },
     hl: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 56 56">
                 <path
                     fill="#F37B21"
@@ -1006,7 +1004,7 @@ export const CUSTOM_ICONS: {
     },
     undertale: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="50%" height="50%" viewBox="0 0 16 16">
                 <path
                     fill="#fe0000"
@@ -1017,7 +1015,7 @@ export const CUSTOM_ICONS: {
     },
     "apex-legends": {
         background: "bg-[#CD3334]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 50 50">
                 <path
                     fill="#FAFAFA"
@@ -1028,7 +1026,7 @@ export const CUSTOM_ICONS: {
     },
     bioshock: {
         background: "bg-[#592A13]",
-        icon: (
+        Icon: (
             <svg width="90%" height="90%" viewBox="0 0 100 100">
                 <path
                     fill="#D9A066"
@@ -1039,7 +1037,7 @@ export const CUSTOM_ICONS: {
     },
     blasphemous: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 50 100">
                 <path
                     fill="#F48937"
@@ -1050,7 +1048,7 @@ export const CUSTOM_ICONS: {
     },
     celeste: {
         background: "bg-[#6EC8E4]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 50 65">
                 <path
                     fill="#DE2A2A"
@@ -1070,7 +1068,7 @@ export const CUSTOM_ICONS: {
     },
     cuphead: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 65 42">
                 <path
                     fill="#F64413"
@@ -1085,16 +1083,16 @@ export const CUSTOM_ICONS: {
     },
     pokemon: {
         background:
-            "bg-gradient-to-b from-[#FF1C1C] from-50% to-50% to-soft-white",
-        icon: (
+            "bg-gradient-to-b from-[#FF1C1C] from-50% to-50% to-base-white",
+        Icon: (
             <div className="w-full h-1 bg-black flex justify-center items-center">
-                <div className="border-4 border-black bg-soft-white h-4 w-4 rounded-full" />
+                <div className="border-4 border-black bg-base-white h-4 w-4 rounded-full" />
             </div>
         ),
     },
     digimon: {
         background: "bg-[#2674AC]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 75 65">
                 <path
                     fill="#CBF1F5"
@@ -1105,7 +1103,7 @@ export const CUSTOM_ICONS: {
     },
     l4d: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 100 100">
                 <path
                     fill="#EB1C24"
@@ -1120,7 +1118,7 @@ export const CUSTOM_ICONS: {
     },
     hotd: {
         background: "bg-[#880808]",
-        icon: (
+        Icon: (
             <svg height="80%" width="80%" viewBox="0 0 68 195">
                 <path
                     fill="#FAFAFA"
@@ -1130,8 +1128,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     dnd: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg height="70%" width="70%" viewBox="0 0 50 50">
                 <path
                     fill="#BABEC0"
@@ -1141,8 +1139,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     witcher: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg height="80%" width="80%" viewBox="0 0 43 37">
                 <path
                     fill="#BABEC0"
@@ -1153,7 +1151,7 @@ export const CUSTOM_ICONS: {
     },
     gta: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg height="80%" width="80%" viewBox="0 0 80 67">
                 <path
                     fill="#fff"
@@ -1164,7 +1162,7 @@ export const CUSTOM_ICONS: {
     },
     "stardew-valley": {
         background: "bg-[#DDA059]",
-        icon: (
+        Icon: (
             <svg height="70%" width="70%" viewBox="0 0 50 50">
                 <path
                     fill="#6B3710"
@@ -1192,15 +1190,15 @@ export const CUSTOM_ICONS: {
     },
     jpog: {
         background: "bg-[#FF2200]",
-        icon: (
+        Icon: (
             <svg viewBox="0 0 50 50">
                 <path d="m31 35 1-1-1 1Zm1-3-2 2 2-2Zm5-4-2 2c3-1 2-2 2-2Zm-4 1c2 0 3-2 2-2l-2 2Zm-2 0 2-2s1 1-2 2Zm-3-9v-3c1-2 4 3 3 3 1 1-1 3-1 3l-2-3Zm-3-2 1-4c2 1 1 6 0 5-1 1-2 0-1-1Zm8 28s-1-3-3-3c-9 1-12 7-12 1-3 3-14 5-12-1 5 4 12-9 15-3 0 0 0-2-2-2-1-1 1-2 2 0l-2-2c-2 1-12 9-7 2 6-1 4-6 7-4 0-2-3-1-3 0 0 0 0-3 3-2h-3c-2 1 0 3-1 3-6 6-13 1-4-5l1 3c2-8 4-7 3-3l2-3c2 4 13 14 15 10-8-5-9-10-6-10 0 0-2-4-3-3 1 0 2-2 3 0 0-1 1-1 3 1 1 0 6 3 8 2l1 1c0 1 2-1 1-3 2-2-6-6-10-10-3-3-2-5-4-4-1-3-2 2-9 1-1 9-5 2-4 7 0 3-5 10-7 5 0 3-3 6-5 3v23h40s-2-9-7-4m-5-16-1 2c1 1 1-1 1-2Zm-1 0-1 1 1-1Zm0-2-2 2 2-2Zm3 3-2 2c1 1 2-1 2-2Zm-1-3 2-2-2 2Zm0-1 1-2-1 2Z" />
             </svg>
         ),
     },
     ff: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 60 40">
                 <defs>
                     <linearGradient
@@ -1226,7 +1224,7 @@ export const CUSTOM_ICONS: {
     },
     ragnarok: {
         background: "bg-[#9699CD]",
-        icon: (
+        Icon: (
             <svg width="90%" height="90%" viewBox="0 0 50 50">
                 <path
                     fill="#97262C"
@@ -1261,7 +1259,7 @@ export const CUSTOM_ICONS: {
     },
     "zoo-tycoon": {
         background: "bg-[#F89320]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 100 40">
                 <path
                     fill="#FAFAFA"
@@ -1272,11 +1270,11 @@ export const CUSTOM_ICONS: {
     },
     yugioh: {
         background: "bg-[#78432e]",
-        icon: <div className="w-[30%] h-[60%] rounded-[100%] bg-black"></div>,
+        Icon: <div className="w-[30%] h-[60%] rounded-[100%] bg-black"></div>,
     },
     pvz: {
         background: "bg-[#00570D]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 50 50">
                 <path
                     fill="#FAFC81"
@@ -1293,7 +1291,7 @@ export const CUSTOM_ICONS: {
     },
     bandicoot: {
         background: "bg-[#A1662F]",
-        icon: (
+        Icon: (
             <svg width="90%" height="90%" viewBox="0 0 75 47">
                 <path
                     fill="#000008"
@@ -1321,7 +1319,7 @@ export const CUSTOM_ICONS: {
     },
     cyberpunk: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 100 100">
                 <path
                     fill="#BABEC0"
@@ -1331,8 +1329,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     ac: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 100 120">
                 <path
                     fill="#c1232c"
@@ -1344,7 +1342,7 @@ export const CUSTOM_ICONS: {
     dw: {
         background:
             "bg-gradient-to-r from-[#00c01c] via-[#0220c0] to-[#dc0202]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 121 68">
                 <path
                     fill="#FAFAFA"
@@ -1356,11 +1354,11 @@ export const CUSTOM_ICONS: {
     ina: {
         background:
             "bg-gradient-to-b from-[#ff0000] from-50% to-50% to-[#FFFFFF]",
-        icon: <></>,
+        Icon: <></>,
     },
     mas: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg viewBox="0 0 100 100">
                 <path fill="#0052B4" d="M0 50V0h50v50H0Z" />
                 <path
@@ -1375,8 +1373,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     jpn: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="w-full h-full flex items-center justify-center">
                 <div className="w-full h-full shadow-[inset_0_0_8px_black] bg-[#BABEC0]" />
                 <div className="absolute w-[40%] h-[40%] bg-[#4a4a4a] rounded-full" />
@@ -1385,7 +1383,7 @@ export const CUSTOM_ICONS: {
     },
     chn: {
         background: "bg-[#EE1C25]",
-        icon: (
+        Icon: (
             <svg viewBox="0 0 70 70">
                 <path
                     fill="#FF0"
@@ -1396,7 +1394,7 @@ export const CUSTOM_ICONS: {
     },
     eng: {
         background: "bg-[#00247D]",
-        icon: (
+        Icon: (
             <div className="w-full h-full">
                 <div className="shadow-[inset_0_0_8px_black] absolute w-full h-full z-[1]" />
                 <svg viewBox="0 0 100 100">
@@ -1429,8 +1427,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     ned: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="h-full w-full flex justify-between flex-col">
                 <div className="w-full h-[33%] bg-[#C8102E]" />
                 <div className="w-full h-[33%] bg-[#003DA5]" />
@@ -1438,8 +1436,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     fra: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="h-full w-full flex justify-between">
                 <div className="w-[33%] h-full bg-[#002654]" />
                 <div className="w-[33%] h-full bg-[#ED2939]" />
@@ -1448,7 +1446,7 @@ export const CUSTOM_ICONS: {
     },
     ger: {
         background: "bg-[#BABEC0]",
-        icon: (
+        Icon: (
             <div className="w-full h-full flex flex-col">
                 <div className="absolute w-full h-full z-[1] shadow-[inset_0_0_8px_black]" />
                 <div className="w-full h-full bg-[#3a3a3a]" />
@@ -1459,7 +1457,7 @@ export const CUSTOM_ICONS: {
     },
     esp: {
         background: "bg-[#F1BF00]",
-        icon: (
+        Icon: (
             <div className="w-full h-full flex flex-col justify-between">
                 <div className="absolute w-full h-full z-[1] shadow-[inset_0_0_8px_black]" />
                 <div className="w-full h-[27.5%] bg-[#6a6a6a]" />
@@ -1472,7 +1470,7 @@ export const CUSTOM_ICONS: {
     },
     por: {
         background: "bg-[#FF0000]",
-        icon: (
+        Icon: (
             <div className="w-full h-full flex items-center">
                 <div className="absolute w-full h-full z-[1] shadow-[inset_0_0_8px_black]" />
                 <div className="w-4 h-4 left-[20%] rounded-full absolute bg-[#ababab]" />
@@ -1482,8 +1480,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     ita: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="w-full h-full flex justify-between">
                 <div className="absolute w-full h-full z-[1] shadow-[inset_0_0_8px_black]" />
                 <div className="w-[33%] h-full bg-[#008C45]" />
@@ -1492,8 +1490,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     rus: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="w-full h-full flex flex-col justify-end">
                 <div className="absolute w-full h-full z-[1] shadow-[inset_0_0_8px_black]" />
                 <div className="w-full h-[33%] bg-[#1C3578]" />
@@ -1502,8 +1500,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     pol: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="w-full h-full flex flex-col">
                 <div className="absolute w-full h-full z-[1] shadow-[inset_0_0_8px_black]" />
                 <div className="w-full h-full bg-[#E6E6E6]" />
@@ -1512,8 +1510,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     swe: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="w-full h-full grid grid-cols-2 gap-1 bg-[#BABEC0]">
                 <div className="absolute w-full h-full z-[1] shadow-[inset_0_0_8px_black]" />
                 <div className="w-full h-full bg-[#4A4A4A]" />
@@ -1524,8 +1522,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     windows: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <div className="w-full h-full grid grid-cols-2 gap-[2px]">
                 <div className="absolute w-full h-full z-[1] shadow-[inset_0_0_8px_black]" />
                 <div className="w-full h-full bg-[#F25022]" />
@@ -1536,40 +1534,40 @@ export const CUSTOM_ICONS: {
         ),
     },
     mac: {
-        background: "bg-soft-white",
-        icon: <i className="text-black ri-apple-fill" />,
+        background: "bg-base-white",
+        Icon: <i className="text-black ri-apple-fill" />,
     },
     linux: {
         background: "bg-[#E95420]",
-        icon: <i className="ri-ubuntu-fill" />,
+        Icon: <i className="ri-ubuntu-fill" />,
     },
     youtube: {
         background: "bg-[#CD201F]",
-        icon: <i className="ri-play-fill" />,
+        Icon: <i className="ri-play-fill" />,
     },
     paper: {
         background: "bg-[#A1662F]",
-        icon: <i className="text-[#f6eee3] ri-file-paper-2-fill" />,
+        Icon: <i className="text-[#f6eee3] ri-file-paper-2-fill" />,
     },
     notepad: {
         background: "bg-[#108CC6]",
-        icon: <i className="text-[1.75rem] ri-calendar-fill" />,
+        Icon: <i className="text-[1.75rem] ri-calendar-fill" />,
     },
     excel: {
         background: "bg-[#217346]",
-        icon: <i className="text-[1.75rem] ri-file-excel-2-fill" />,
+        Icon: <i className="text-[1.75rem] ri-file-excel-2-fill" />,
     },
     pp: {
         background: "bg-[#D04423]",
-        icon: <i className="text-[1.75rem] ri-file-ppt-2-fill" />,
+        Icon: <i className="text-[1.75rem] ri-file-ppt-2-fill" />,
     },
     word: {
         background: "bg-[#0078D4]",
-        icon: <i className="text-[1.75rem] ri-file-word-2-fill" />,
+        Icon: <i className="text-[1.75rem] ri-file-word-2-fill" />,
     },
     vscode: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 100 100">
                 <path
                     fill="#0065A9"
@@ -1587,8 +1585,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     eclipse: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 100 100">
                 <path
                     fill="#2C2255"
@@ -1604,7 +1602,7 @@ export const CUSTOM_ICONS: {
     intellij: {
         background:
             "bg-[conic-gradient(#087cfa_180deg,#ad4a91,#f97a12,#fe315d,#087cfa)]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 45 45">
                 <path d="M0 0h45v45H0z" />
                 <path
@@ -1615,8 +1613,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     slack: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 100 100">
                 <path
                     fill="#E01E5A"
@@ -1639,20 +1637,20 @@ export const CUSTOM_ICONS: {
     },
     trello: {
         background: "bg-[#0079BF]",
-        icon: (
+        Icon: (
             <div className="h-full w-full p-[10px] flex gap-1">
-                <div className="h-full w-full rounded-[2px] bg-soft-white" />
-                <div className="h-[60%] w-full rounded-[2px] bg-soft-white" />
+                <div className="h-full w-full rounded-[2px] bg-base-white" />
+                <div className="h-[60%] w-full rounded-[2px] bg-base-white" />
             </div>
         ),
     },
     loop: {
         background: "bg-gradient-to-r from-[#6d05e8] to-[#51e6ff]",
-        icon: <i className="ri-microsoft-loop-line" />,
+        Icon: <i className="ri-microsoft-loop-line" />,
     },
     jira: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 25 25">
                 <path
                     fill="#2684ff"
@@ -1670,8 +1668,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     confluence: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 50 50">
                 <path
                     fill="#0052cc"
@@ -1685,12 +1683,12 @@ export const CUSTOM_ICONS: {
         ),
     },
     wordpress: {
-        background: "bg-soft-white",
-        icon: <i className="text-[2.5rem] text-[#BABEC0] ri-wordpress-fill" />,
+        background: "bg-base-white",
+        Icon: <i className="text-[2.5rem] text-[#BABEC0] ri-wordpress-fill" />,
     },
     wix: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 150 60">
                 <path
                     fill="#BABEC0"
@@ -1700,8 +1698,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     figma: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 100 150">
                 <path
                     fill="#0acf83"
@@ -1725,7 +1723,7 @@ export const CUSTOM_ICONS: {
     },
     overleaf: {
         background: "bg-[#47a141]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 58 67">
                 <path
                     fill="#fff"
@@ -1735,8 +1733,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     matlab: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 28 25">
                 <defs>
                     <linearGradient
@@ -1779,8 +1777,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     r: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 72 55">
                 <path
                     fill="#BABEC0"
@@ -1794,16 +1792,16 @@ export const CUSTOM_ICONS: {
         ),
     },
     wiki: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 60 40">
                 <path d="M60 0v1l-3 1-3 4-14 34h-1l-7-16-8 16h-1L5 4 3 2 0 1V0h16v1l-4 1v1l13 28 5-10-8-17-2-2-3-1V0h16v1l-3 1-1 1 4 12 5-11-1-2-2-1h-1V0h12v1l-4 2-7 15 6 13L52 4l-1-2-3-1V0h12Z" />
             </svg>
         ),
     },
     scholar: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 50 50">
                 <path fill="#4285f4" d="M25 40 0 20 25 0v40Z" />
                 <path fill="#356ac3" d="m25 40 25-20L25 0v40Z" />
@@ -1820,15 +1818,15 @@ export const CUSTOM_ICONS: {
     },
     wolfram: {
         background: "bg-[#DD1100]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" fill="#FAFAFA" viewBox="0 0 55 57">
                 <path d="m47 29 8-9-12-3 1-12-10 5-7-10-6 10-10-5 1 12-12 3 8 8-8 9 12 3-1 12 10-5 6 10 7-10 10 5-1-12 12-3-8-8Zm4 6-7-2-5-6 7 2 5 6ZM32 46l-4 7v-8l5-6-1 7Zm-7-29-7-3-4-5 7 3 4 5Zm9-5 7-3-4 5-7 3 4-5Zm8 6-4 5v-8l4-6v9ZM27 44l-4-8 4-6 5 6-5 8Zm-8-19-1-9 9 3v8l-8-2Zm9-6 9-3-1 9-8 2v-8Zm-15-1V9l4 6v8l-4-5Zm13 11-5 6-8-2 5-7 8 3Zm-4 10 5 6v8l-4-7-1-7Zm7-10 8-3 5 7-8 2-5-6Zm23-8-6 7-8-3 5-6 9 2ZM27 3l5 8-5 6-4-6 4-8ZM3 21l9-2 5 6-8 3-6-7Zm6 8 7-2-5 6-7 2 5-6Zm-5 8 7-3 8 2-6 2-9-1Zm9 3 8-3v8l-9 4 1-9Zm21 5v-8l8 3 1 9-9-4Zm8-7-6-2 8-2 7 3-9 1Z" />
             </svg>
         ),
     },
     arxiv: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 80 110">
                 <path
                     fill="#aa142d"
@@ -1844,7 +1842,7 @@ export const CUSTOM_ICONS: {
     },
     jstor: {
         background: "bg-[#990000]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 50 50">
                 <path
                     fill="#fff"
@@ -1855,7 +1853,7 @@ export const CUSTOM_ICONS: {
     },
     desmos: {
         background: "bg-gradient-to-t from-[#0f6733] to-[#158f48]",
-        icon: (
+        Icon: (
             <div className="w-full h-full">
                 <div className="w-full h-full absolute z-[1] shadow-[inset_0_0_8px_black]" />
                 <svg viewBox="0 0 100 100">
@@ -1868,17 +1866,17 @@ export const CUSTOM_ICONS: {
         ),
     },
     stackoverflow: {
-        background: "bg-soft-white",
-        icon: <i className="text-[#F47F24] ri-stack-overflow-line" />,
+        background: "bg-base-white",
+        Icon: <i className="text-[#F47F24] ri-stack-overflow-line" />,
     },
     dribbble: {
         background: "bg-[#ca2e6a]",
-        icon: <i className="ri-dribbble-line" />,
+        Icon: <i className="ri-dribbble-line" />,
     },
     // Courtesy of svgrepo
     ableton: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 24 24" fill="#BABEC0">
                 <path d="M0 6v12h2V6zm3 0v12h2V6zm3 0v12h2V6zm4 0v12h1V6zm3 0v2h11V6zm0 4v1h11v-1zm0 3v1h11v-1zm0 3v2h11v-2z" />
             </svg>
@@ -1886,7 +1884,7 @@ export const CUSTOM_ICONS: {
     },
     houdini: {
         background: "bg-black", // #FF6600
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 24 24">
                 <path
                     fill="#BABEC0"
@@ -1897,7 +1895,7 @@ export const CUSTOM_ICONS: {
     },
     "foundry-nuke": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 24 24" fill="#BABEC0">
                 <path d="M12.3 0A12 12 0 1 1 0 11.7v-.02A12 12 0 0 1 12.3 0zm0 1.24A10.76 10.76 0 1 0 22.74 12.3v-.03A10.76 10.76 0 0 0 12.3 1.24zm5.83 8.3h2.4c.98 0 .69-.87.69-.87a9.59 9.59 0 0 0-2.11-3.43v.01a10.05 10.05 0 0 0-3.36-2.33.61.61 0 0 0-.9.62l-.14 2.4s.02.77-.63.77c-.81 0-1.49-.05-1.49-.05a2.31 2.31 0 0 1-1.25-.54l-2.47-2.6a1.09 1.09 0 0 0-1.4-.2A9.76 9.76 0 0 0 2.74 8.7c-.26.71.33.8.73.8h6a2.09 2.09 0 0 1 1.68.63c.78.83 1.33 1.37 1.33 1.37s.48.54 1.26 1.36c.43.46.63 1.09.54 1.71 0 0-.29 5.75-.29 6-.03.4.04 1 .77.78a9.76 9.76 0 0 0 5.62-4.43 1.1 1.1 0 0 0-.12-1.42l-2.47-2.6a2.3 2.3 0 0 1-.5-1.28s-.02-.69.03-1.5c.05-.64.8-.58.8-.58zm-2.36 1.38c-.47.47-1.48.23-2.22-.55-.73-.77-.92-1.8-.45-2.25.48-.45 1.5-.24 2.24.54.74.77.9 1.79.43 2.26z" />
             </svg>
@@ -1905,7 +1903,7 @@ export const CUSTOM_ICONS: {
     },
     mari: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="184 25 449 432">
                 <path
                     fill="#BABEC0"
@@ -1916,8 +1914,8 @@ export const CUSTOM_ICONS: {
     },
     // Courtesy of icons8.com
     "fl-studio": {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 48 48">
                 <path
                     fill="#fe900d"
@@ -1939,8 +1937,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     "cinema-4d": {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 24 24" fill="#BABEC0">
                 <path d="M12 5.1a14 14 0 0 0-6.7 3 8.3 8.3 0 0 0-.3 2 9 9 0 0 0 9.2 8.7 9 9 0 0 0 2.1-.3 17 17 0 0 0 3-7.7c.3-2.8 1-3.6 1.7-4.2l.9-.4A8.1 8.1 0 0 0 17.5 2v.1c.4 1.6-1.4 2.3-5.5 3zM23.2 8a3 3 0 0 1-.1-.2c-.6-1.5-2-.5-2.4.3-.8 1.7-.6 2.4-1 4.2s-1.3 5-2.8 6.6c-2.1 2.5-4.4 3.5-7.7 3.2s-5.8-3-6.7-5c-.8-1.8-1-3.7 0-6.1s3.7-4.5 6.2-5.5 4.6-1 6-1.5c1.4-.4 2.2-1 2.2-1.7s-.8-1-1.2-1.2A12.2 12.2 0 0 0 12 .4C5.4.4 0 5.6 0 12.1s5.4 11.6 12 11.6 12-5.2 12-11.6a11.4 11.4 0 0 0-.8-4.2z" />
             </svg>
@@ -1948,8 +1946,8 @@ export const CUSTOM_ICONS: {
     },
     // Courtesy of vectorlogo.zone
     python: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 32 32">
                 <defs>
                     <linearGradient
@@ -1994,23 +1992,23 @@ export const CUSTOM_ICONS: {
     },
     jquery: {
         background: "bg-[#0769AD]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" fill="#fff" viewBox="0 0 32 32">
                 <path d="M2 8c-3 4-2 9 0 13v1l1 1v1a16 16 0 0 0 1 0v1h1a20 20 0 0 0 0 1h1a17 17 0 0 0 0 1h1v1h1v1a21 21 0 0 0 1 0h1v1h2a22 22 0 0 0 1 1h1c13 2 17-8 17-8-3 4-9 5-15 4h-1a19 19 0 0 1 0-1 21 21 0 0 1-1 0h-1a5 5 0 0 1 0-1h-1a22 22 0 0 1-1 0v-1h-1v-1H9v-1H8a8 8 0 0 1 0-1 17 17 0 0 1-1 0l-1-1A14 14 0 0 1 4 5m7-1c-2 3-2 7 0 10a13 13 0 0 0 0 2l2 1v1a13 13 0 0 0 1 0v1a14 14 0 0 0 1 0 12 12 0 0 0 1 1 11 11 0 0 0 1 0 14 14 0 0 0 1 1h1c11 2 13-6 13-6-2 3-6 4-11 3a13 13 0 0 1-1 0 15 15 0 0 1-1 0 13 13 0 0 1 0-1h-1a12 12 0 0 1-1 0v-1a13 13 0 0 1-1 0c-2-2-4-4-4-6V2m6 0a6 6 0 0 0 0 6l4 4h1c6 2 8-3 8-3-1 2-4 2-6 2l-1-1a9 9 0 0 1-1 0 9 9 0 0 1-1-1c-3-2-4-5-3-8" />
             </svg>
         ),
     },
     flask: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 32 32">
                 <path d="m10 27-4-3-4-8-2-5c-1-2 0-3 2-4 0 0 2 0 0 0V6l1-1C2 4 5 4 4 3 2 1 6 1 5 3l2 1c1 1 2 0 2 2l3 1 3 1c-1 1-4-1-4 1l2 9c0 2 1 3 3 5l4 3 4 1c1 0 2-2 3-1 0 0-2 1 0 1h2c1 1 3-1 3 1l-3 1-3 1h-5l-8-1-3-2zm2 1 4 1 7 1-3-1h-4l-5-2 2 1-2-1c-1 0-1 0 0 0l1 1zm-3-2v-1l-1-1c-1 1-1-1-1-1l-2-2-1-2-1-1 2 4 3 3 1 1zm-4-4s1 0 0 0zm6 5c0-1-1-1 0 0zm0 0c0-1 0 0 0 0zm1 0c1 0 0 0 0 0zm2 1s-1 0 0 0zm-3-2c1 0-1 0 0 0zm1 0s-1 0 0 0zm3 2c0 1 3 1 1 1 0 0-3-1-1-1zm-5-4s-1 0 0 0zm1 1c1 0-1 0 0 0zm1 1c1 0 0 0 0 0zm-3-2c1 0 3 0 1-1-1 0-2 0-1 1zm4 2c1 0-1 0 0 0zm-1-1c2 1-1-1 0 0zm3 2c1 0-2 0 0 0zm-7-4zm9 5s0 1 0 0zm-6-4s-1 0 0 0zm-2-1s-2-1 0 0zm-3-2c0-1-1-1 0 0zm7 4s0 1 0 0zm5 3s-1 0 0 0zm-5-3s-1 0 0 0zm-4-2c1 0-1 0 0 0zm6 3c1 0-1 0 0 0zm-3-2c1 1-1 0 0 0zm4 3h2c1-1-1 1 0 0l3 1h2l-1-1-3-1-3-2v-1l-2-2c-1-1-1-2-1 0l-1-1v-4h-1v-1c1 0 0 0 0 0v-4s0-3-1-2H8c2 1 0 1 0 1H6c2 0 0 1-1 1v1l-1 1 1 1v2-1H4v1l2 1h1c-1 0-3-1-1-1v-1 1h1c1 1 1 1 0 0l1 2v1l1-1 1 2v-1c1 1 0 1-1 1l2 1v1h-1l4 2 1 1h-2l3 1c-1 0-1 0 0 0v1zm-1-4h-1 1zm4 3zm-5-4c0-1 0 1 0 0zm-1-1h1zm-5-3c1 0 0 0 0 0zm4 2c1-1 1 1 0 0zm-2-2c-1 0 0 0 0 0zm2 1c0-1 0-1 0 0zm-4-3-1-2 1 1 1 1s-1 0 0 0H8zm-2-1c0-1 1 1 0 0zm1 0s0 1 0 0zm-1-1c-1 0-1-1 0 0 0 0-1-1 0 0 0 0 0 1 0 0zm0 0c1 0 0 0 0 0zm1 0c-1-1 0 1 0 0zm-1-1c-2-1 2 1 0 1v-1zm4 3v-1 1zm1 1c1-1 1 0 0 0zm0-1s0 1 0 0zm-5-3h1-1zm3 2c0-2 0 0 0 0zm2 1c0-1 0 0 0 0zm-5-3h1-1zm5 2c0-1 0-1 0 0zm-4-3s-1-1 0 0c0 0 1 0 0 0 1 1 0 0 0 0zm4 3c0-2 0 0 0 0zm-5-4zm1 1c1-1 1 0 0 0zm3 1s0 1 0 0zm0 0c0-1 0 0 0 0zm0-1s0 1 0 0zm0 0 1-2v1l-1 1zm1-3zm-1 14zm1 1h1-1zm-2-2s1 1 0 0v-1c-1 0-1 0 0 0v-1H7v1c1 0 2 1 0 0l2 1zm1 1c2 0-1-1 0 0zm8 5c0-1 0 0 0 0zm1 0h1-1c-1 0-1 0 0 0zM6 20c0-1-1-1 0 0zm1 0c-1 0-1 0 0 0zm5 3c0 1 2 1 0 0 0 0-1 0 0 0zm6 5c1-1 0 0 0 0zm2 1c0-1 0 0 0 0zm0-1c1 0-1 0 0 0zM4 18l-1-2-1-1 2 3zm16 10c1-1-1 0 0 0zm1 1c1-1-1-1 0 0zM6 19c0-1-1 0 0 0zm15 9zm-10-6s-1 0 0 0zm0 0zm11 7c1-1-1-1 0 0zm0-1s-1 1 0 0zm1 2c1-1 0 0 0 0zM6 19h2l-1-2-1 1c-1-1 0 0 0 0v1zm-3-3s-1-3-1-1l1 1zm6 4c-1-1 0 0 0 0zm1 0c0-1-1 0 0 0zm7 5c0-1 0 0 0 0zm1 0c-1 0-1 0 0 0zm3 2s-1 0 0 0zM5 16s-1 0 0 0zm12 8c-1-1-1 0 0 0zM4 16c1-1 0 0 0 0zm2 0zm19 12h2-3 1zM6 17c0-1 0 0 0 0zm-4-3c0-1-1 0 0 0zm1 0s-1 0 0 0zm1 0zm3 2zm-4-2c0-1-1 0 0 0zm-2-2zm1 0s-1 0 0 0zm1 1c1 0-1 0 0 0zm22 14c0-1-1-1 0 0zm3 1c0-1-1 0 0 0zM3 12c1 0 0 0 0 0zm-2-1 1-2 1 1h1l3-1 4-1 1-1H8L4 8C2 8 4 9 4 9v1L3 9c-2 0-3 0-2 2zm3-2h1-1zm1-1s0 1 0 0zm0 0v1-1zm1 0zm0 0h1-1zm3 0c0-2 2 0 0 0zm1-1s1 0 0 0c0 0 0 1 0 0zm-7 5c1-1-1-1 0 0zm1 0s-1 0 0 0zm-2-1c0-1-1-1 0 0zm27 17c0-1 0 0 0 0zm-3-2c1-1 0 0 0 0zm4 2h1-1zM4 12v-1c-1 0 2 1 0 0v1zm1 0zm1-2s-1 0 0 0zM4 7h3C6 6 6 6 7 7V6h1-2L4 7zm0-1c1-1 2 0 1-1L4 6zm2 0 1-1H6v1zM5 4c0-1-1 0 0 0zm0 0c2 0 0 0 0 0zM4 3V2v1zm10 5c1 0-1-1 0 0z" />
             </svg>
         ),
     },
     java: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 32 32">
                 <path
                     fill="#4e7896"
@@ -2025,7 +2023,7 @@ export const CUSTOM_ICONS: {
     },
     spring: {
         background: "bg-[#68BD45]",
-        icon: (
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 64 64">
                 <path
                     fill="#fafafa"
@@ -2035,8 +2033,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     firebase: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="60%" height="60%" viewBox="0 0 32 32">
                 <path fill="#ffa000" d="m20 12-4 3-3-6 2-4h1z" />
                 <path fill="#f57f17" d="m13 9 3 6L4 26z" />
@@ -2046,8 +2044,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     postgresql: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 25.6 25.6">
                 <g fill="none" stroke="#BABEC0">
                     <path
@@ -2073,7 +2071,7 @@ export const CUSTOM_ICONS: {
     },
     mongodb: {
         background: "bg-[#00684A]",
-        icon: (
+        Icon: (
             <svg width="40%" height="80%" viewBox="0 0 120 258">
                 <path
                     fill="#fff"
@@ -2083,8 +2081,8 @@ export const CUSTOM_ICONS: {
         ),
     },
     gcp: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 64 64">
                 <path
                     fill="#ea4335"
@@ -2107,7 +2105,7 @@ export const CUSTOM_ICONS: {
     },
     datadog: {
         background: "bg-[#632CA6]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 800.5 701">
                 <path fill="none" d="M546 341z" />
                 <path
@@ -2119,7 +2117,7 @@ export const CUSTOM_ICONS: {
     },
     pytorch: {
         background: "bg-[#DE3412]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 64 64">
                 <g
                     transform="matrix(2.21262 0 0 2.21262 -39.453867 -1.770085)"
@@ -2133,7 +2131,7 @@ export const CUSTOM_ICONS: {
     },
     kubernetes: {
         background: "bg-[#3970E4]",
-        icon: (
+        Icon: (
             <svg width="100%" height="100%" viewBox="0 0 32 32">
                 <path
                     fill="#BABEC0"
@@ -2144,16 +2142,16 @@ export const CUSTOM_ICONS: {
         ),
     },
     rust: {
-        background: "bg-soft-white",
-        icon: (
-            <svg fill="#BABEC0" width="90%" height="90%" viewBox="0 0 32 32">
+        background: "bg-base-white",
+        Icon: (
+            <svg fill="#000000" width="90%" height="90%" viewBox="0 0 32 32">
                 <path d="M15 4a1 1 0 1 1 2 0 1 1 0 0 1-2 0M4 12a1 1 0 1 1 2 0 1 1 0 0 1-2 0m22 0a1 1 0 0 1 2 0 1 1 0 0 1-2 0M6 14a1 1 0 0 0 1-1l-1-1h2v7H5a12 12 0 0 1-1-4zm7 0v-2h4l2 1-2 1zM8 26a1 1 0 1 1 2 0 1 1 0 0 1-2 0m14 0a1 1 0 0 1 2 0 1 1 0 0 1-2 0m0-2h-1v3a12 12 0 0 1-10 0v-3H8a12 12 0 0 1-1-1h9v-4h-3v-2h3c1 0 2 0 2 2l1 2 1 2h5a12 12 0 0 1-1 1zm6-9a12 12 0 0 1 0 2h-2v1l-1 1h-1l-2-4 2-3c0-2-1-3-2-3l-2-1H7a12 12 0 0 1 7-4l1 2h2l1-2a12 12 0 0 1 8 6l-1 3a1 1 0 0 0 0 1zm2 0v-1l2-1h-1l-1-1 1-2h-1l-1-1V7h-2V5c1 0 0-1 0 0h-2V3h-2l-1-1V1l-2 1-1-1V0l-1 2h-1l-1-2-1 2h-1l-1-2v1l-1 1-2-1v1L9 3H7v2H5c0-1-1 0 0 0v2H3v2l-1 1H1l1 2-1 1H0l2 1v1l-2 1 2 1v1l-2 1h1l1 1-1 2h1l1 1v2h2v2c-1 0 0 1 0 0h2v2h2l1 1v1l2-1 1 1v1l1-2h1l1 2 1-2h1l1 2v-1l1-1 2 1v-1l1-1h2v-2h2c0 1 1 0 0 0v-2h2v-2l1-1h1l-1-2 1-1h1l-2-1v-1l2-1z" />
             </svg>
         ),
     },
     "unreal-engine": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 32 32" fill="#BABEC0">
                 <path d="M16 0C7.2 0 .1 7.2.1 16S7.2 32 16 32s15.9-7.2 15.9-16S24.8 0 16 0zm0 .7a15.3 15.3 0 0 1 10.7 26.1 15 15 0 0 1-21.4 0 15.3 15.3 0 0 1 0-21.6A15 15 0 0 1 16 .7zm-.8 5.6c-2.6.7-5 2-8.2 5.7s-2.5 6.7-2.5 6.7.8-2 3-4.3c1-1 1.7-1.4 2.2-1.4.5 0 .9.4.9.8v7.5c0 .7-.5.9-1 .8H9c2.2 3 7.4 3.5 7.4 3.5l2.3-2.4 2.1 1.8c3.9-2.3 5.7-6.5 5.7-6.5-1.7 1.8-2.8 2.2-3.4 2.2-.6 0-.8-.3-.8-.3a113.9 113.9 0 0 1 0-9.4A30 30 0 0 1 25 7.3c-3.9.8-6 3.4-6 3.4-.7-.5-2-.5-2-.5.6.4 1.2 1.3 1.2 2.1v8s-1.3 1.1-2.3 1.1c-.6 0-1-.3-1.2-.6l-.2-.3v-9.8l-.4.2c-.3 0-.5-.1-.6-.5-.2-.2-.2-.6-.2-1 0-1.9 2-3 2-3z" />
             </svg>
@@ -2162,7 +2160,7 @@ export const CUSTOM_ICONS: {
     // Courtesy of FontAwesome.
     laravel: {
         background: "bg-[#F05340]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" fill="#BABEC0" viewBox="0 0 512 512">
                 <path d="M504 116a6 6 0 0 0 0-1 9 9 0 0 0 0-1 6 6 0 0 0-1-1 9 9 0 0 0-1-1 9 9 0 0 0-1-1l-97-55a8 8 0 0 0-8 0l-96 55a8 8 0 0 0-1 1 8 8 0 0 0-1 0 8 8 0 0 0 0 1l-1 1a10 10 0 0 0 0 1l-1 1a8 8 0 0 0 0 2v105l-80 46V63a8 8 0 0 0 0-2h-1a8 8 0 0 0 0-2h-1a9 9 0 0 0 0-1 10 10 0 0 0-1-1 10 10 0 0 0-1-1L116 1a8 8 0 0 0-8 0L11 57a7 7 0 0 0-1 0 8 8 0 0 0 0 1 8 8 0 0 0-1 1H8a8 8 0 0 0 0 2 7 7 0 0 0-1 0 8 8 0 0 0 0 2v330a8 8 0 0 0 4 7l193 111a9 9 0 0 0 1 0l1 1a8 8 0 0 0 4 0 9 9 0 0 0 2-1l192-111a8 8 0 0 0 4-7V288l93-53a8 8 0 0 0 4-7V118a9 9 0 0 0-1-2zM112 17l80 47-80 46-81-47zm88 60v202l-47 26-33 20V124l46-27zm0 413L23 389V77l34 20 47 27v215a7 7 0 0 0 0 1 8 8 0 0 0 0 1 6 6 0 0 0 0 1 6 6 0 0 0 1 1 8 8 0 0 0 1 1l1 1a9 9 0 0 0 1 1l92 52zm8-106-80-45 84-49 92-53 80 46-58 34zm184 5L216 490v-92l131-75 45-26zm0-120-33-19-47-27v-91l34 19 46 27zm8-105-80-46 80-46 81 46zm8 105v-91l47-27 34-19v91z" />
             </svg>
@@ -2170,7 +2168,7 @@ export const CUSTOM_ICONS: {
     },
     "sass-scss": {
         background: "bg-[#CC6699]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 640 512">
                 <path
                     fill="#fafafa"
@@ -2181,11 +2179,11 @@ export const CUSTOM_ICONS: {
     },
     "node-js": {
         background: "bg-[#3C873A]",
-        icon: <i className="text-white ri-nodejs-fill" />,
+        Icon: <i className="text-white ri-nodejs-fill" />,
     },
     go: {
         background: "bg-[#29BEB0]",
-        icon: (
+        Icon: (
             <svg width="75%" height="75%" viewBox="0 0 640 512">
                 <path
                     fill="#fff"
@@ -2196,15 +2194,15 @@ export const CUSTOM_ICONS: {
     },
     docker: {
         background: "bg-[#0DB7ED]",
-        icon: (
+        Icon: (
             <svg width="70%" height="60%" fill="#fff" viewBox="0 0 640 512">
                 <path d="M350 236h-66v-59h66v59zm0-204h-66v61h66V32zm78 145h-66v59h66v-59zm-156-72h-66v60h66v-60zm78 0h-66v60h66v-60zm277 100c-15-10-48-13-73-9-4-24-17-45-41-63l-14-10-10 14c-18 28-23 74-4 104-8 5-25 11-48 11H2c-8 51 6 117 44 162 37 44 93 66 166 66 157 0 274-72 328-204 22 0 68 0 91-45l9-17-13-9zm-511-28H50v59h66v-59zm78 0h-66v59h66v-59zm78 0h-66v59h66v-59zm-78-72h-66v60h66v-60z" />
             </svg>
         ),
     },
     aws: {
-        background: "bg-soft-white",
-        icon: (
+        background: "bg-base-white",
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 304 182">
                 <path
                     fill="#252F3E"
@@ -2219,7 +2217,7 @@ export const CUSTOM_ICONS: {
     },
     ansible: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="-97.6 -147.2 64 64">
                 <path
                     fill="#fafafa"
@@ -2231,7 +2229,7 @@ export const CUSTOM_ICONS: {
     },
     jenkins: {
         background: "bg-[#F0D6B7]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 256 256">
                 <g fill="#000">
                     <path d="M132 1c-17 2-35 9-56 21-15 9-22 17-25 25 0 2-2 4-4 5-8 6-14 24-11 40 1 7 1 8-2 12-2 4-2 7-3 13-1 21 10 39 25 42 2 1 3 2 4 7l4 12 4 9c0 3 0 3-21 16-37 22-35 20-35 27l4 15 4 11h212a735 735 0 0 1 11-40c0-6-1-7-16-20-6-6-12-11-12-13-1-2-1-3 3-11 9-17 14-40 15-66 1-25-2-44-10-60-4-7-6-10-16-20a64 64 0 0 0-20-16c-9-5-20-8-32-9h-23zm33 11c17 5 30 12 37 21l7 9 4 4h-6c-4 0-5 1-7 3l-4 5v3l3-2c5-2 8-1 13 1 12 5 14 12 15 40 0 21-1 31-4 45-4 16-12 31-22 44-5 6-17 13-28 17-6 2-9 2-17 2-8-1-10-1-17-4-13-6-22-14-33-30-4-5-5-6-5-4 0 7 16 27 27 34l4 3h-5l-8 2-4 2c-2 1-16-1-22-4-3 0-7-3-9-5-6-6-15-26-17-37 0-5 0-5 3-8 3-4 4-8 1-8l-6 3-7 2c-3 0-9-4-12-7-3-4-7-13-8-18-1-12 7-22 18-22 7 0 10 3 13 11l1 6h6c8-1 9-2 6-14s-3-14 1-31c2-13 2-14 1-20-2-6-2-7 1-11 7-11 29-27 44-32 8-3 24-3 36 1zm-60 6-13 9c-7 3-13 7-20 14-3 3-6 6-9 6l-5 1 3-5c6-8 19-18 33-23 8-3 10-4 11-2zM78 54c0 1-1 2-7 4-9 2-15 6-19 12s-5 11-5 20c0 8-1 10-3 3-1-7 1-19 3-25 4-7 15-15 26-16 4-1 5-1 5 2zm24 157c12 1 12 1 11 4l-1 4c-1 2-14-3-17-6-4-3-3-6 0-4l7 2zm79-3c0 1-2 3-6 5-5 4-5 4-10 4l-10-4-3-2 5 1 14-2 10-2zm-1 33 5 2c2 0 2 1 2 3 0 3 0 3-4 3l-4-1-2-1-2 1-6 1c-4 0-5 0-6-3-3-3-2-5 4-7 7-1 9-1 13 2zm25 5 4 3h-9c-9 0-9 0-9-2 0-4 1-4 6-4 4 0 5 1 8 3z" />
@@ -2242,7 +2240,7 @@ export const CUSTOM_ICONS: {
     },
     unity: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg
                 width="67.5%"
                 height="70%"
@@ -2255,7 +2253,7 @@ export const CUSTOM_ICONS: {
     },
     "unity-inactive": {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg
                 width="67.5%"
                 height="70%"
@@ -2268,7 +2266,7 @@ export const CUSTOM_ICONS: {
     },
     tensorflow: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 64 64">
                 <path
                     fill="#cccccc"
@@ -2287,7 +2285,7 @@ export const CUSTOM_ICONS: {
     },
     symfony: {
         background: "bg-black",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" fill="#BABEC0" viewBox="0 0 512 512">
                 <path d="M256 8a248 248 0 1 0 0 496 248 248 0 0 0 0-496zm134 144c-12 0-20-7-20-17s7-14 6-19c0-7-10-7-13-7-39 1-48 57-58 114 21 3 36-1 45-6 12-8-4-16-2-25 4-18 33-19 32 5 0 18-26 42-77 36-11 60-19 115-58 162-29 34-59 40-72 40-25 1-41-12-42-30 0-17 15-26 25-26 22-1 30 25 15 34-13 9 0 12 2 12 10 0 17-5 22-9 24-20 33-55 45-118 8-50 17-78 18-82-16-13-27-29-49-35-16-4-26 0-32 8-8 10-6 23 2 31l13 14c15 18 24 32 21 50-6 30-41 53-83 40-36-11-43-36-39-50 8-25 43-12 35 13-3 9-5 9-6 13-5 15 41 29 51-1 4-15-6-22-23-40-28-32-16-65 3-80 53-39 101 18 111 26 37-109 101-105 102-105 26-1 45 10 45 29 0 7-4 22-19 23z" />
             </svg>
@@ -2296,7 +2294,7 @@ export const CUSTOM_ICONS: {
     // Courtesy of Icon Mafia
     ruby: {
         background: "bg-[#D91404]",
-        icon: (
+        Icon: (
             <svg width="60%" height="60%" fill="#fafafa" viewBox="0 0 512 512">
                 <path d="m365 387 109 96-214-16a631 631 0 0 0 105-80zm121 58 20-262c-10 25-26 54-46 86l26 176zm-113-64 108 96-29-197c-24 36-52 72-79 101zm-127 94c-23 13-47 23-72 31l250-17-178-14zM37 349l66 152 54-178-120 26zm136-35 182 59-47-185-135 126zm145-144 170-11L355 50l-37 120zM415 3 304 2l49 35 62-34zM5 284 1 392l27-48-23-60zm61 43c21 2 42-3 64-12a342 342 0 0 0 110-83c80-78 112-166 77-201-8-8-20-13-35-13-45 0-114 34-172 92-55 55-91 121-92 167 0 16 5 29 14 38 8 8 19 11 34 12zm165 145 8-4-74-141-55 183 4-1a348 348 0 0 0 117-37zm150-117 2-2 3-4 5-6a847 847 0 0 0 55-75l-9-6-115-70 45 179 14-16zM508 68 368 48l134 110a229 229 0 0 0 9-57c1-12 0-23-3-33zm-54 192 1-2 11-17c12-21 26-50 32-72l-174 11 116 71 14 9zM245 466h1c38-21 72-47 110-84l-185-60 74 144zM1 412c0 24 5 44 15 59l8-103-23 44zm33-51L24 480c15 19 34 27 62 27h9l-5-12c-11-27-42-104-56-134zM506 61c-2-7-5-12-8-18-12-21-34-34-65-40l-67 38 140 20z" />
             </svg>
@@ -2305,12 +2303,12 @@ export const CUSTOM_ICONS: {
     // Courtesy of World vector logo
     nextjs: {
         background: "bg-black",
-        icon: <i className="text-white ri-nextjs-fill" />,
+        Icon: <i className="text-white ri-nextjs-fill" />,
     },
     // Courtesy of Tech Icons
     jest: {
         background: "bg-[#99425B]",
-        icon: (
+        Icon: (
             <svg width="70%" height="70%" viewBox="0 0 128 128">
                 <path
                     fill="#fafafa"
@@ -2322,7 +2320,7 @@ export const CUSTOM_ICONS: {
     // Courtesy of GraphQL
     graphql: {
         background: "bg-[#E10098]",
-        icon: (
+        Icon: (
             <svg width="80%" height="80%" viewBox="0 0 100 100" fill="#f0f0f0">
                 <path
                     fillRule="evenodd"

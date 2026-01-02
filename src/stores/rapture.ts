@@ -1,4 +1,4 @@
-import { DEFAULT_DESKTOP } from "@/features/resume/constants/constants";
+import { DEFAULT_DESKTOP } from "@/features/portfolio/constants";
 import { UserSettings } from "@/interfaces/user";
 import { createContext } from "react";
 

@@ -1,25 +1,38 @@
 import { DepthContext } from "@/stores/depth";
-import { useState } from "react";
-import { Portfolio } from "../resume/Portfolio";
-import { Directory } from "./Directory";
-import styles from "./index.module.scss";
+import { useRef, useState } from "react";
+import { Directory } from "../directory/Directory";
+import { Portfolio } from "../portfolio/Portfolio";
+import { WaterBackground } from "./WaterBackground";
+import { scrollDom } from "@/utils/dom";
 
 /**
- * Top level container with directory navigation and raindrops effect
+ * Top level container
  */
 export const MainContainer: React.FC = () => {
     const [dive, setDive] = useState<boolean>(false);
+    const scrollRef = useRef<HTMLDivElement>(null);
+
+    const goUp = () => {
+        setDive(false);
+    };
+
+    const goDown = () => {
+        setDive(true);
+        scrollDom(scrollRef.current, window.innerHeight, 2000);
+    };
 
     return (
         <div
-            className={`${styles.portfolioContainer} items-center w-screen flex flex-col overflow-y-scroll h-[200vh]`}
+            ref={scrollRef}
+            className={`animate-load-in w-screen h-dvh sm:h-screen overflow-hidden relative`}
         >
-            <div className="w-full h-full flex flex-col [background:linear-gradient(90deg,_rgba(0,0,0,0.3)_30%,_rgba(0,0,0,0.3)_70%)] sm:[background:linear-gradient(90deg,_rgba(0,0,0,0.5)_0%,_transparent_50%,_rgba(0,0,0,0.5)_100%)]">
-                <DepthContext.Provider value={{ dive, setDive }}>
+            <WaterBackground />
+            <DepthContext.Provider value={{ dive, goUp, goDown }}>
+                <div className="flex flex-col w-full relative z-1 h-[200vh]">
                     <Directory />
                     <Portfolio />
-                </DepthContext.Provider>
-            </div>
+                </div>
+            </DepthContext.Provider>
         </div>
     );
 };
