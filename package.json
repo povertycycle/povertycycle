@@ -10,8 +10,6 @@
     "deploy": "npm run build && npm run export && touch ./out/.nojekyll && gh-pages -d out -t true"
   },
   "dependencies": {
-    "@tailwindcss/postcss": "^4.1.18",
-    "eslint-config-next": "^16.2.6",
     "next": "^16.2.6",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
@@ -19,14 +17,18 @@
   },
   "devDependencies": {
     "@types/node": "^20.12.11",
-    "@types/react": "^18.3.1",
-    "@types/react-dom": "^18.3.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
     "@types/react-scroll": "^1.8.10",
     "autoprefixer": "^10.4.19",
-    "daisyui": "^4.11.1",
     "postcss": "^8.5.14",
     "sass": "^1.77.0",
-    "tailwindcss": "^4.1.18",
-    "typescript": "^5.9.3"
+    "tailwindcss": "4.3.3",
+    "typescript": "^5.9.3",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@tailwindcss/turbopack": "4.3.3",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "prettier": "^3.10.1"
   }
 }

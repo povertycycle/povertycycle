@@ -1,16 +1,16 @@
-import { createContext, Dispatch, SetStateAction } from "react";
+import { createContext } from "react";
 
 type DepthContextProps = {
-    dive: boolean;
-    goDown: () => void;
-    goUp: () => void;
+  dive: boolean;
+  goDown: () => void;
+  goUp: () => void;
 };
 
 /**
  * Depth context for playing animations
  */
 export const DepthContext = createContext<DepthContextProps>({
-    dive: false,
-    goDown() {},
-    goUp() {},
+  dive: false,
+  goDown() {},
+  goUp() {},
 });

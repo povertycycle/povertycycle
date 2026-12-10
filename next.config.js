@@ -1,6 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    output: 'export'
-}
+  output: "export",
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
+};
 
-module.exports = nextConfig
+module.exports = nextConfig;
